@@ -1,4 +1,4 @@
-"""Vídeo da divisão por espectro partidário.
+"""Vídeo da divisão por espectro partidário, só entre ministros com filiação partidária.
 
 Uso: python gerar_video.py saida.mp4 [processos]
      python gerar_video.py quadro 40 quadro.png
@@ -17,19 +17,19 @@ def yr(d):
 # (chave, bloco, cor)
 B=[('PT','Esquerda',(200,36,34)),('OE','Esquerda',(238,112,90)),
    ('MDB','Centro',(228,168,40)),('PSDB','Centro',(192,130,14)),('OC','Centro',(243,208,128)),
-   ('OD','Direita',(128,170,242)),('PP','Direita',(52,110,222)),('PFL','Direita',(24,58,142)),
-   ('SEM','Sem partido',(196,198,205)),('NL','Não localizado',(232,233,237))]
-BL=[('Esquerda',(200,36,34)),('Centro',(172,114,6)),('Direita',(30,84,196)),('Sem partido',(96,98,106)),('Não localizado',(140,142,150))]
+   ('OD','Direita',(128,170,242)),('PP','Direita',(52,110,222)),('PFL','Direita',(24,58,142))]
+BL=[('Esquerda',(200,36,34)),('Centro',(172,114,6)),('Direita',(30,84,196))]
 LC={'OE':(214,84,62),'MDB':(186,128,10),'PSDB':(150,98,8),'OC':(180,136,40),'OD':(84,132,220)}
-FAM={'PT':'PT','PMDB':'MDB','MDB':'MDB','PSDB':'PSDB','PFL':'PFL','DEM':'PFL','União Brasil':'PFL','PDS':'PP','PPB':'PP','PP':'PP','Sem partido':'SEM','Não localizado':'NL'}
+FAM={'PT':'PT','PMDB':'MDB','MDB':'MDB','PSDB':'PSDB','PFL':'PFL','DEM':'PFL','União Brasil':'PFL','PDS':'PP','PPB':'PP','PP':'PP'}
 RESTO={'Esquerda':'OE','Centro':'OC','Direita':'OD'}
 def nome(k,t):
     if k=='MDB': return 'PMDB' if t<2017.97 else 'MDB'
     if k=='PFL': return 'PFL' if t<2007.24 else 'DEM' if t<2022.1 else 'União'
     if k=='PP': return 'PDS' if t<1993.3 else 'PPB' if t<2003.3 else 'PP'
     return {'PT':'PT','PSDB':'PSDB'}.get(k,'Outros')
+SEMP=('Sem partido','Não localizado')
 def vec(c):
-    n=sum(c.values());o={b[0]:0. for b in B}
+    c={p:v for p,v in c.items() if p not in SEMP};n=sum(c.values());o={b[0]:0. for b in B}
     # o PP de 1993-1995 é outro partido (Partido Progressista), somado a "Outros"
     for p,v in c.items(): o[FAM.get(p) or RESTO[bloco(p)]]+=v/n
     return [o[b[0]] for b in B]
@@ -59,19 +59,19 @@ F=[pchip(kt,kv[:,j]) for j in range(len(B))]
 def vals(t):
     v=np.clip(np.stack([f(np.asarray(t,float)) for f in F],-1),0,1);return v/v.sum(-1,keepdims=True)
 GS=[yr(dt(s)) for g,s in G]+[T1]
-INFO=[('José Sarney', '1985–1990', 'sarney', '#PMDB# lidera; um quarto está sem partido localizado.'),
-('Fernando Collor', '1990–1992', 'collor', 'Oito em cada dez ministros sem partido.'),
-('Itamar Franco', '1992–1994', 'itamar', 'Maioria sem partido; o #centro# vem a seguir.'),
-('Fernando Henrique Cardoso', '1º mandato · 1995–1998', 'fhc', 'Maioria sem partido; #PSDB# lidera entre as siglas.'),
-('Fernando Henrique Cardoso', '2º mandato · 1999–2002', 'fhc', '#PSDB# e *PFL* são as maiores siglas.'),
-('Luiz Inácio Lula da Silva', '1º mandato · 2003–2006', 'lula1', '%PT% tem metade dos ministros.'),
-('Luiz Inácio Lula da Silva', '2º mandato · 2007–2010', 'lula1', '#PMDB# cresce; %esquerda% segue com metade.'),
-('Dilma Rousseff', '1º mandato · 2011–2014', 'dilma', '%Esquerda% mantém metade; %PT% tem 40%.'),
-('Dilma Rousseff', '2º mandato · 2015–2016', 'dilma', '%Esquerda% recua: 38%, em média.'),
-('Michel Temer', '2016–2018', 'temer', '#Centro# e *direita* somam dois terços.'),
-('Jair Bolsonaro', '2019–2022', 'bolsonaro', 'Maioria sem partido; *direita* domina entre as siglas.'),
-('Luiz Inácio Lula da Silva', '3º mandato · 2023–2026', 'lula3', '%Esquerda% lidera até 2026, quando os sem partido viram maioria.'),
-('Luiz Inácio Lula da Silva', '4º mandato · 41 nomes anunciados', 'lula3', '%Esquerda% larga com 54%; *direita*, com 17%; #centro#, com 7%.')]
+INFO=[('José Sarney', '1985–1990', 'sarney', '#PMDB# tem dois terços dos filiados.'),
+('Fernando Collor', '1990–1992', 'collor', 'São de 3 a 9 filiados; *PFL* lidera.'),
+('Itamar Franco', '1992–1994', 'itamar', '#Centro# lidera: 60%, em média.'),
+('Fernando Henrique Cardoso', '1º mandato · 1995–1998', 'fhc', '#PSDB# é a maior sigla: 40%, em média.'),
+('Fernando Henrique Cardoso', '2º mandato · 1999–2002', 'fhc', '#PSDB# passa de 60% após a saída do *PFL*, em 2002.'),
+('Luiz Inácio Lula da Silva', '1º mandato · 2003–2006', 'lula1', '%PT% tem dois terços dos filiados.'),
+('Luiz Inácio Lula da Silva', '2º mandato · 2007–2010', 'lula1', '#PMDB# cresce; %PT% fica com metade.'),
+('Dilma Rousseff', '1º mandato · 2011–2014', 'dilma', '%Esquerda% sobe a 70%, em média.'),
+('Dilma Rousseff', '2º mandato · 2015–2016', 'dilma', '%Esquerda% recua: 54%, em média.'),
+('Michel Temer', '2016–2018', 'temer', '#Centro# e *direita* têm nove em cada dez filiados.'),
+('Jair Bolsonaro', '2019–2022', 'bolsonaro', '*Direita* domina: 92%, em média.'),
+('Luiz Inácio Lula da Silva', '3º mandato · 2023–2026', 'lula3', '%Esquerda% lidera: 72%, em média.'),
+('Luiz Inácio Lula da Silva', '4º mandato', 'lula3', '%Esquerda% larga com 69%; *direita*, com 22%; #centro#, com 9%.')]
 PC={'*':(30,84,196),'%':(200,36,34),'#':(172,114,6)}
 RK='/System/Library/Fonts/Supplemental/Rockwell.ttc'
 _n={ImageFont.truetype(RK,20,index=i).getname()[1]:i for i in range(4)}
@@ -86,7 +86,12 @@ FEM=[(g,yr(d),*women(d)) for g,d,k in K[:-1]]+[('Lula 4',L4,_l4.count('Mulher'),
 def fem(i,t):
     ks=[f for f in FEM if f[0]==G[i][0]];p=[f for f in ks if f[1]<=t+1e-9]
     return (p[-1] if p else ks[0])[2:]
-ROXO=(122,62,158)
+# sem filiação: sobre todos os titulares; 'Não localizado' é contado à parte
+SEMF=[(g,yr(d),k['Sem partido'],sum(k.values()),k['Não localizado']) for g,d,k in KP]
+def semf(i,t):
+    ks=[f for f in SEMF if f[0]==G[i][0]];p=[f for f in ks if f[1]<=t+1e-9]
+    return (p[-1] if p else ks[0])[2:]
+ROXO=(122,62,158);CINZA=(84,87,97)
 @functools.lru_cache(None)
 def font(s,w=700):
     return ImageFont.truetype(RK,s,index=RB if w>=600 else RR)
@@ -133,14 +138,14 @@ def rich(d,x,y,txt,f,maxw,lh,a):
 # ---- roteiro (segundos)
 TE=2.8;CO=.5;RUN=50.0;LT=2.2;HOLD=3.5;ZO=1.4;END_=9.0
 S1=TE+CO;S2=S1+RUN;S3=S2+LT;S4=S3+HOLD;S5=S4+ZO;TOT=S5+END_;WIN=10.
-CC=['%Esquerda%: 54%. O %PT%, com 46%, tem a maior fatia desde Lula 1.','Sem partido: de 56% para 20%.']
+CC=['%PT%: 59% dos filiados, maior fatia desde 2014.','Sem filiação: de 56% a 20%.']
 def frontier(s):
     if s<S2: return T0+(L4-T0)*(s-S1)/RUN
     return L4+(T1-L4)*ease((s-S2)/LT)
-FT=['Titulares em exercício, um retrato por semestre, pelo partido na posse. Lula 4: anunciados até 30/12/2026. Espectro: média',
-'das estimativas de Zucco e Power (2024) para 1990–2021; centro de -0,25 a +0,25. União Brasil e Patriota: classificação própria.',
-'Fonte: base própria (Wikipédia e Wikidata). Fotos oficiais: Presidência da República, Agência Brasil e EBC, via Wikimedia',
-'Commons (CC BY e CC BY-SA).']
+FT=['Gráfico: só ministros com filiação partidária na posse, um retrato por semestre. Indicadores: todos os titulares em exercício.',
+'Lula 4: anunciados até 30/12/2026. Espectro: média de Zucco e Power (2024) para 1990–2021; centro de -0,25 a +0,25. União Brasil',
+'e Patriota: classificação própria. Fonte: base própria (Wikipédia e Wikidata). Fotos: Presidência da República, Agência Brasil',
+'e EBC, via Wikimedia Commons (CC BY e CC BY-SA).']
 def pill(im,x,y,w,h,c):
     m=Image.new('L',(int(w*4),h*4),0);ImageDraw.Draw(m).rounded_rectangle((0,0,m.width-1,m.height-1),h*2,fill=255)
     m=m.resize((max(1,round(w)),h),Image.LANCZOS);im.paste(c,(round(x),round(y)),m)
@@ -156,9 +161,8 @@ def frame(s):
         u=s-S5
         fade=ease(u/.5)*(1-ease((u-6)/.6));sp=1-ease((u-3)/.5)
         for j,b in enumerate(B):
-            if b[1]=='Esquerda': pale[j]=0
-            elif b[0]=='SEM': pale[j]=.75*fade*sp
-            else: pale[j]=.75*fade
+            if b[0]=='PT': pale[j]=0
+            else: pale[j]=.75*fade*sp
     img=np.empty((H,W,3),np.float32);img[:]=BG
     hh=int(round(h));spyr=h/win if s<S1 and s>=TE else CH/win if h>=CH-.5 else h/win
     if s>=TE and s<S1: spyr=CH/win;top=T1-h/spyr if False else top
@@ -168,7 +172,7 @@ def frame(s):
         xs=(np.arange(X0,X1)+.5).astype(np.float32);e=e.astype(np.float32);row=np.empty((hh,X1-X0,3),np.float32);row[:]=cols[0];ln=np.zeros((hh,X1-X0),np.float32)
         for j in range(len(B)-1):
             q=xs[None]-e[:,j:j+1];row+=np.clip(q+.5,0,1)[...,None]*(cols[j+1]-cols[j])
-            sl=np.gradient(e[:,j]) if hh>2 else np.zeros(hh);hw=(1.6 if win<14 else 1.6-.7*min(1,(win-14)/20))*np.sqrt(1+np.minimum(sl**2,60))
+            sl=np.gradient(e[:,j]) if hh>2 else np.zeros(hh);hw=(1.6 if win<14 else 1.6-.7*min(1,(win-14)/20))*np.sqrt(1+np.minimum(sl**2,1e5))
             wd=np.clip(np.minimum(e[:,j]-(e[:,j-1] if j else X0),X1-e[:,j])/3,0,1)
             np.maximum(ln,np.clip(hw[:,None].astype(np.float32)-np.abs(q)+.5,0,1)*wd[:,None].astype(np.float32),out=ln)
         row+=(255-row)*ln[...,None]
@@ -222,13 +226,16 @@ def frame(s):
             for i in range(len(it)-1):
                 g=(it[i][1]+it[i+1][1])/2-(xs_[i+1]-xs_[i])
                 if g>0: xs_[i]-=g/2;xs_[i+1]+=g/2
-            for i in range(len(it)): xs_[i]=min(max(xs_[i],X0+it[i][1]/2-6),SX1-it[i][1]/2)
+            for i in range(len(it)): xs_[i]=min(max(xs_[i],X0+it[i][1]/2-6),X1+6-it[i][1]/2)
         for x,i in zip(xs_,it):
             if i[8]-i[7]>8: d.line((i[7]+3,yb+52,i[8]-3,yb+52),fill=i[4],width=4)
             d.text((x,yb+85),f'{i[3]*100:.0f}%',font=i[5],fill=i[4],anchor='ms');d.text((x,yb+106),i[2],font=i[6],fill=i[4],anchor='ms')
+        # base: quantos filiados há no retrato
+        q,n,u=semf(max(cur,0) if s>=S1 else 12,fr);cx=(SX0+SX1)/2
+        d.text((cx,yb+85),str(n-q-u),font=font(32,800),fill=mix(INK,la),anchor='ms');d.text((cx,yb+106),'filiados',font=font(19,700),fill=mix(INK,la),anchor='ms')
     # cabeçalho
     d.text((40,86),'O espectro político dos ministérios',font=font(52,800),fill=INK,anchor='ls')
-    rich(d,41,136,'%Esquerda%, #centro#, *direita* e sem partido, da redemocratização a Lula 4',font(26,700),1010,30,1)
+    rich(d,41,136,'%Esquerda%, #centro# e *direita* entre ministros com partido, de 1985 a Lula 4',font(26,700),1010,30,1)
     # painel inferior
     if s<S1:
         rich(d,X0,1130,'Que forças políticas ocuparam 13 gabinetes?',font(44,800),940,56,min(1,(TE-s)/.4) if s<TE else 0)
@@ -241,7 +248,7 @@ def frame(s):
         else:
             if prev: pp=photo(prev);im.paste(pp[0],(X0,PY),pp[1])
             im.paste(pi[0],(X0,PY),pi[1].point(lambda z:int(z*q)))
-        tx=X0+PW+24;TW=850-tx;d=ImageDraw.Draw(im,'RGBA')
+        tx=X0+PW+24;TW=694-tx;d=ImageDraw.Draw(im,'RGBA')
         out=ease((s-S4)/.4) if s>S4 else 0
         ylab=str(int(fr)) if fr<L4-1e-6 else 'jan. 2027'
         if out<1:
@@ -254,15 +261,18 @@ def frame(s):
             d.text((tx,PY+20),'Lula 4 · 41 nomes anunciados',font=font(21,500),fill=mix((98,100,108),z),anchor='ls')
             y=rich(d,tx,PY+58,CC[0],font(28,800),TW,34,ease(u/.4) if u>0 else 0)
             rich(d,tx,y+10,CC[1],font(28,800),TW,34,ease((u-3)/.4) if u>3 else 0)
-        # marcador de gênero
-        w,n=fem(i,fr);p=w/n;gx=882;gw=SX1-gx;ga=ease((s-S1)/.35)
-        d.line((gx-18,PY+4,gx-18,PY+PH-4),fill=(222,223,228,int(255*ga)),width=2)
-        d.text((gx,PY+20),'Mulheres',font=font(21,700),fill=mix(ROXO,ga),anchor='ls')
-        d.text((gx-1,PY+70),f'{p*100:.0f}%',font=font(48,800),fill=mix(ROXO,ga),anchor='ls')
-        pill(im,gx,PY+86,gw,12,mix((229,222,236),ga))
-        if w: pill(im,gx,PY+86,max(12,gw*p),12,mix(ROXO,ga))
-        d.text((gx,PY+124),f'{w} de {n}',font=font(19,500),fill=mix((98,100,108),ga),anchor='ls')
-        d.text((gx,PY+147),'ministros' if i<12 else 'anunciados',font=font(19,500),fill=mix((98,100,108),ga),anchor='ls')
+        # indicadores sobre todos os ministros: sem filiação e mulheres
+        ga=ease((s-S1)/.35);tot='ministros' if i<12 else 'anunciados'
+        q,n,u=semf(i,fr);w,m=fem(i,fr);assert n==m
+        for gx,gw,t,c,cl,x,l3 in((722,140,'Sem filiação',CINZA,(226,227,232),q,f'+{u} sem inform.' if u else tot),(904,144,'Mulheres',ROXO,(229,222,236),w,tot)):
+            p=x/n
+            d.line((gx-18,PY+4,gx-18,PY+PH-4),fill=(222,223,228,int(255*ga)),width=2)
+            d.text((gx,PY+20),t,font=font(21,700),fill=mix(c,ga),anchor='ls')
+            d.text((gx-1,PY+70),f'{p*100:.0f}%',font=font(48,800),fill=mix(c,ga),anchor='ls')
+            pill(im,gx,PY+86,gw,12,mix(cl,ga))
+            if x: pill(im,gx,PY+86,max(12,gw*p),12,mix(c,ga))
+            d.text((gx,PY+124),f'{x} de {n}',font=font(19,500),fill=mix((98,100,108),ga),anchor='ls')
+            d.text((gx,PY+147),l3,font=font(19,500),fill=mix((98,100,108),ga),anchor='ls')
     for y,t in zip((1268,1289,1310,1331),FT): d.text((X0,y),t,font=font(15,500),fill=(112,114,122),anchor='ls')
     return im
 def codifica(a,b,o):

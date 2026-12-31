@@ -1,750 +1,750 @@
-governo,data,partido,bloco,ministros,titulares,participacao
-Sarney,1985-04-29,PMDB,Centro,9,28,0.3214
-Sarney,1985-04-29,Não localizado,Não localizado,7,28,0.25
-Sarney,1985-04-29,Sem partido,Sem partido,7,28,0.25
-Sarney,1985-04-29,PFL,Direita,4,28,0.1429
-Sarney,1985-04-29,PDS,Direita,1,28,0.0357
-Sarney,1985-10-21,PMDB,Centro,9,28,0.3214
-Sarney,1985-10-21,Não localizado,Não localizado,8,28,0.2857
-Sarney,1985-10-21,Sem partido,Sem partido,6,28,0.2143
-Sarney,1985-10-21,PFL,Direita,4,28,0.1429
-Sarney,1985-10-21,PDS,Direita,1,28,0.0357
-Sarney,1986-04-14,PMDB,Centro,9,28,0.3214
-Sarney,1986-04-14,Não localizado,Não localizado,8,28,0.2857
-Sarney,1986-04-14,Sem partido,Sem partido,6,28,0.2143
-Sarney,1986-04-14,PFL,Direita,4,28,0.1429
-Sarney,1986-04-14,PDS,Direita,1,28,0.0357
-Sarney,1986-10-06,PMDB,Centro,10,28,0.3571
-Sarney,1986-10-06,Não localizado,Não localizado,7,28,0.25
-Sarney,1986-10-06,Sem partido,Sem partido,6,28,0.2143
-Sarney,1986-10-06,PFL,Direita,4,28,0.1429
-Sarney,1986-10-06,PDS,Direita,1,28,0.0357
-Sarney,1987-03-30,PMDB,Centro,11,28,0.3929
-Sarney,1987-03-30,Não localizado,Não localizado,6,28,0.2143
-Sarney,1987-03-30,Sem partido,Sem partido,6,28,0.2143
-Sarney,1987-03-30,PFL,Direita,4,28,0.1429
-Sarney,1987-03-30,PDS,Direita,1,28,0.0357
-Sarney,1987-09-21,PMDB,Centro,11,27,0.4074
-Sarney,1987-09-21,Sem partido,Sem partido,6,27,0.2222
-Sarney,1987-09-21,Não localizado,Não localizado,5,27,0.1852
-Sarney,1987-09-21,PFL,Direita,4,27,0.1481
-Sarney,1987-09-21,PDS,Direita,1,27,0.037
-Sarney,1988-03-14,PMDB,Centro,10,28,0.3571
-Sarney,1988-03-14,Sem partido,Sem partido,7,28,0.25
-Sarney,1988-03-14,Não localizado,Não localizado,6,28,0.2143
-Sarney,1988-03-14,PFL,Direita,4,28,0.1429
-Sarney,1988-03-14,PDS,Direita,1,28,0.0357
-Sarney,1988-09-05,PMDB,Centro,8,27,0.2963
-Sarney,1988-09-05,Não localizado,Não localizado,7,27,0.2593
-Sarney,1988-09-05,Sem partido,Sem partido,7,27,0.2593
-Sarney,1988-09-05,PFL,Direita,4,27,0.1481
-Sarney,1988-09-05,PDS,Direita,1,27,0.037
-Sarney,1989-02-27,Sem partido,Sem partido,8,23,0.3478
-Sarney,1989-02-27,Não localizado,Não localizado,7,23,0.3043
-Sarney,1989-02-27,PMDB,Centro,5,23,0.2174
-Sarney,1989-02-27,PFL,Direita,2,23,0.087
-Sarney,1989-02-27,PDS,Direita,1,23,0.0435
-Sarney,1989-08-21,Não localizado,Não localizado,8,23,0.3478
-Sarney,1989-08-21,Sem partido,Sem partido,7,23,0.3043
-Sarney,1989-08-21,PMDB,Centro,5,23,0.2174
-Sarney,1989-08-21,PFL,Direita,2,23,0.087
-Sarney,1989-08-21,PDS,Direita,1,23,0.0435
-Sarney,1990-02-13,Sem partido,Sem partido,7,22,0.3182
-Sarney,1990-02-13,Não localizado,Não localizado,6,22,0.2727
-Sarney,1990-02-13,PMDB,Centro,6,22,0.2727
-Sarney,1990-02-13,PFL,Direita,2,22,0.0909
-Sarney,1990-02-13,PDS,Direita,1,22,0.0455
-Collor,1990-04-29,Sem partido,Sem partido,19,23,0.8261
-Collor,1990-04-29,PFL,Direita,2,23,0.087
-Collor,1990-04-29,PMDB,Centro,1,23,0.0435
-Collor,1990-04-29,PTB,Direita,1,23,0.0435
-Collor,1990-10-17,Sem partido,Sem partido,19,23,0.8261
-Collor,1990-10-17,PFL,Direita,2,23,0.087
-Collor,1990-10-17,PDS,Direita,1,23,0.0435
-Collor,1990-10-17,PTB,Direita,1,23,0.0435
-Collor,1991-04-06,Sem partido,Sem partido,19,23,0.8261
-Collor,1991-04-06,PFL,Direita,2,23,0.087
-Collor,1991-04-06,PDS,Direita,1,23,0.0435
-Collor,1991-04-06,PTB,Direita,1,23,0.0435
-Collor,1991-09-25,Sem partido,Sem partido,20,24,0.8333
-Collor,1991-09-25,PFL,Direita,2,24,0.0833
-Collor,1991-09-25,PDS,Direita,1,24,0.0417
-Collor,1991-09-25,PTB,Direita,1,24,0.0417
-Collor,1992-03-14,Sem partido,Sem partido,20,23,0.8696
-Collor,1992-03-14,PFL,Direita,2,23,0.087
-Collor,1992-03-14,PDS,Direita,1,23,0.0435
-Collor,1992-09-02,Sem partido,Sem partido,17,26,0.6538
-Collor,1992-09-02,PFL,Direita,5,26,0.1923
-Collor,1992-09-02,PDS,Direita,1,26,0.0385
-Collor,1992-09-02,PL,Direita,1,26,0.0385
-Collor,1992-09-02,PSDB,Centro,1,26,0.0385
-Collor,1992-09-02,PTB,Direita,1,26,0.0385
-Itamar,1992-11-16,Sem partido,Sem partido,13,27,0.4815
-Itamar,1992-11-16,PSDB,Centro,4,27,0.1481
-Itamar,1992-11-16,PFL,Direita,3,27,0.1111
-Itamar,1992-11-16,PMDB,Centro,3,27,0.1111
-Itamar,1992-11-16,PSB,Esquerda,2,27,0.0741
-Itamar,1992-11-16,PDT,Esquerda,1,27,0.037
-Itamar,1992-11-16,PTB,Direita,1,27,0.037
-Itamar,1993-05-21,Sem partido,Sem partido,14,27,0.5185
-Itamar,1993-05-21,PSDB,Centro,4,27,0.1481
-Itamar,1993-05-21,PMDB,Centro,3,27,0.1111
-Itamar,1993-05-21,PFL,Direita,2,27,0.0741
-Itamar,1993-05-21,PSB,Esquerda,2,27,0.0741
-Itamar,1993-05-21,PDT,Esquerda,1,27,0.037
-Itamar,1993-05-21,PTB,Direita,1,27,0.037
-Itamar,1993-11-24,Sem partido,Sem partido,16,28,0.5714
-Itamar,1993-11-24,PMDB,Centro,4,28,0.1429
-Itamar,1993-11-24,PSDB,Centro,3,28,0.1071
-Itamar,1993-11-24,PFL,Direita,2,28,0.0714
-Itamar,1993-11-24,PDT,Esquerda,1,28,0.0357
-Itamar,1993-11-24,PP,Direita,1,28,0.0357
-Itamar,1993-11-24,PTB,Direita,1,28,0.0357
-Itamar,1994-05-29,Sem partido,Sem partido,22,28,0.7857
-Itamar,1994-05-29,PMDB,Centro,3,28,0.1071
-Itamar,1994-05-29,PFL,Direita,1,28,0.0357
-Itamar,1994-05-29,PP,Direita,1,28,0.0357
-Itamar,1994-05-29,PSDB,Centro,1,28,0.0357
-Itamar,1994-12-02,Sem partido,Sem partido,20,27,0.7407
-Itamar,1994-12-02,PMDB,Centro,3,27,0.1111
-Itamar,1994-12-02,PSDB,Centro,2,27,0.0741
-Itamar,1994-12-02,PFL,Direita,1,27,0.037
-Itamar,1994-12-02,PP,Direita,1,27,0.037
-FHC 1,1995-02-15,Sem partido,Sem partido,18,28,0.6429
-FHC 1,1995-02-15,PSDB,Centro,5,28,0.1786
-FHC 1,1995-02-15,PFL,Direita,2,28,0.0714
-FHC 1,1995-02-15,PMDB,Centro,2,28,0.0714
-FHC 1,1995-02-15,PTB,Direita,1,28,0.0357
-FHC 1,1995-08-07,Sem partido,Sem partido,18,28,0.6429
-FHC 1,1995-08-07,PSDB,Centro,5,28,0.1786
-FHC 1,1995-08-07,PFL,Direita,2,28,0.0714
-FHC 1,1995-08-07,PMDB,Centro,2,28,0.0714
-FHC 1,1995-08-07,PTB,Direita,1,28,0.0357
-FHC 1,1996-01-27,Sem partido,Sem partido,18,28,0.6429
-FHC 1,1996-01-27,PSDB,Centro,5,28,0.1786
-FHC 1,1996-01-27,PFL,Direita,2,28,0.0714
-FHC 1,1996-01-27,PMDB,Centro,2,28,0.0714
-FHC 1,1996-01-27,PTB,Direita,1,28,0.0357
-FHC 1,1996-07-18,Sem partido,Sem partido,18,30,0.6
-FHC 1,1996-07-18,PSDB,Centro,4,30,0.1333
-FHC 1,1996-07-18,PMDB,Centro,3,30,0.1
-FHC 1,1996-07-18,PFL,Direita,2,30,0.0667
-FHC 1,1996-07-18,PPB,Direita,1,30,0.0333
-FHC 1,1996-07-18,PPS,Esquerda,1,30,0.0333
-FHC 1,1996-07-18,PTB,Direita,1,30,0.0333
-FHC 1,1997-01-08,Sem partido,Sem partido,18,30,0.6
-FHC 1,1997-01-08,PSDB,Centro,5,30,0.1667
-FHC 1,1997-01-08,PFL,Direita,2,30,0.0667
-FHC 1,1997-01-08,PMDB,Centro,2,30,0.0667
-FHC 1,1997-01-08,PPB,Direita,1,30,0.0333
-FHC 1,1997-01-08,PPS,Esquerda,1,30,0.0333
-FHC 1,1997-01-08,PTB,Direita,1,30,0.0333
-FHC 1,1997-06-30,Sem partido,Sem partido,17,30,0.5667
-FHC 1,1997-06-30,PSDB,Centro,5,30,0.1667
-FHC 1,1997-06-30,PMDB,Centro,3,30,0.1
-FHC 1,1997-06-30,PFL,Direita,2,30,0.0667
-FHC 1,1997-06-30,PPB,Direita,1,30,0.0333
-FHC 1,1997-06-30,PPS,Esquerda,1,30,0.0333
-FHC 1,1997-06-30,PTB,Direita,1,30,0.0333
-FHC 1,1997-12-20,Sem partido,Sem partido,17,30,0.5667
-FHC 1,1997-12-20,PSDB,Centro,5,30,0.1667
-FHC 1,1997-12-20,PMDB,Centro,3,30,0.1
-FHC 1,1997-12-20,PFL,Direita,2,30,0.0667
-FHC 1,1997-12-20,PPB,Direita,1,30,0.0333
-FHC 1,1997-12-20,PPS,Esquerda,1,30,0.0333
-FHC 1,1997-12-20,PTB,Direita,1,30,0.0333
-FHC 1,1998-06-11,Sem partido,Sem partido,19,29,0.6552
-FHC 1,1998-06-11,PFL,Direita,3,29,0.1034
-FHC 1,1998-06-11,PSDB,Centro,3,29,0.1034
-FHC 1,1998-06-11,PMDB,Centro,2,29,0.069
-FHC 1,1998-06-11,PPB,Direita,1,29,0.0345
-FHC 1,1998-06-11,PPS,Esquerda,1,29,0.0345
-FHC 1,1998-12-02,Sem partido,Sem partido,18,28,0.6429
-FHC 1,1998-12-02,PFL,Direita,3,28,0.1071
-FHC 1,1998-12-02,PSDB,Centro,3,28,0.1071
-FHC 1,1998-12-02,PMDB,Centro,2,28,0.0714
-FHC 1,1998-12-02,PPB,Direita,1,28,0.0357
-FHC 1,1998-12-02,PPS,Esquerda,1,28,0.0357
-FHC 2,1999-02-15,Sem partido,Sem partido,12,27,0.4444
-FHC 2,1999-02-15,PFL,Direita,5,27,0.1852
-FHC 2,1999-02-15,PSDB,Centro,5,27,0.1852
-FHC 2,1999-02-15,PMDB,Centro,2,27,0.0741
-FHC 2,1999-02-15,PPB,Direita,2,27,0.0741
-FHC 2,1999-02-15,PPS,Esquerda,1,27,0.037
-FHC 2,1999-08-07,Sem partido,Sem partido,10,25,0.4
-FHC 2,1999-08-07,PFL,Direita,5,25,0.2
-FHC 2,1999-08-07,PSDB,Centro,5,25,0.2
-FHC 2,1999-08-07,PMDB,Centro,2,25,0.08
-FHC 2,1999-08-07,PPB,Direita,2,25,0.08
-FHC 2,1999-08-07,PPS,Esquerda,1,25,0.04
-FHC 2,2000-01-27,Sem partido,Sem partido,11,24,0.4583
-FHC 2,2000-01-27,PFL,Direita,4,24,0.1667
-FHC 2,2000-01-27,PSDB,Centro,4,24,0.1667
-FHC 2,2000-01-27,PMDB,Centro,2,24,0.0833
-FHC 2,2000-01-27,PPB,Direita,2,24,0.0833
-FHC 2,2000-01-27,PPS,Esquerda,1,24,0.0417
-FHC 2,2000-07-18,Sem partido,Sem partido,11,25,0.44
-FHC 2,2000-07-18,PSDB,Centro,5,25,0.2
-FHC 2,2000-07-18,PFL,Direita,4,25,0.16
-FHC 2,2000-07-18,PMDB,Centro,2,25,0.08
-FHC 2,2000-07-18,PPB,Direita,2,25,0.08
-FHC 2,2000-07-18,PPS,Esquerda,1,25,0.04
-FHC 2,2001-01-08,Sem partido,Sem partido,11,25,0.44
-FHC 2,2001-01-08,PSDB,Centro,5,25,0.2
-FHC 2,2001-01-08,PFL,Direita,4,25,0.16
-FHC 2,2001-01-08,PMDB,Centro,2,25,0.08
-FHC 2,2001-01-08,PPB,Direita,2,25,0.08
-FHC 2,2001-01-08,PPS,Esquerda,1,25,0.04
-FHC 2,2001-06-30,Sem partido,Sem partido,11,26,0.4231
-FHC 2,2001-06-30,PSDB,Centro,7,26,0.2692
-FHC 2,2001-06-30,PFL,Direita,3,26,0.1154
-FHC 2,2001-06-30,PMDB,Centro,2,26,0.0769
-FHC 2,2001-06-30,PPB,Direita,2,26,0.0769
-FHC 2,2001-06-30,PPS,Esquerda,1,26,0.0385
-FHC 2,2001-12-20,Sem partido,Sem partido,11,25,0.44
-FHC 2,2001-12-20,PSDB,Centro,7,25,0.28
-FHC 2,2001-12-20,PFL,Direita,3,25,0.12
-FHC 2,2001-12-20,PPB,Direita,2,25,0.08
-FHC 2,2001-12-20,PMDB,Centro,1,25,0.04
-FHC 2,2001-12-20,PPS,Esquerda,1,25,0.04
-FHC 2,2002-06-11,Sem partido,Sem partido,17,26,0.6538
-FHC 2,2002-06-11,PSDB,Centro,6,26,0.2308
-FHC 2,2002-06-11,PMDB,Centro,2,26,0.0769
-FHC 2,2002-06-11,PPB,Direita,1,26,0.0385
-FHC 2,2002-12-02,Sem partido,Sem partido,18,26,0.6923
-FHC 2,2002-12-02,PSDB,Centro,5,26,0.1923
-FHC 2,2002-12-02,PMDB,Centro,2,26,0.0769
-FHC 2,2002-12-02,PPB,Direita,1,26,0.0385
-Lula 1,2003-02-15,PT,Esquerda,20,35,0.5714
-Lula 1,2003-02-15,Sem partido,Sem partido,7,35,0.2
-Lula 1,2003-02-15,PCdoB,Esquerda,1,35,0.0286
-Lula 1,2003-02-15,PDT,Esquerda,1,35,0.0286
-Lula 1,2003-02-15,PL,Direita,1,35,0.0286
-Lula 1,2003-02-15,PMDB,Centro,1,35,0.0286
-Lula 1,2003-02-15,PPS,Esquerda,1,35,0.0286
-Lula 1,2003-02-15,PSB,Esquerda,1,35,0.0286
-Lula 1,2003-02-15,PTB,Direita,1,35,0.0286
-Lula 1,2003-02-15,PV,Centro,1,35,0.0286
-Lula 1,2003-08-07,PT,Esquerda,20,35,0.5714
-Lula 1,2003-08-07,Sem partido,Sem partido,7,35,0.2
-Lula 1,2003-08-07,PCdoB,Esquerda,1,35,0.0286
-Lula 1,2003-08-07,PDT,Esquerda,1,35,0.0286
-Lula 1,2003-08-07,PL,Direita,1,35,0.0286
-Lula 1,2003-08-07,PMDB,Centro,1,35,0.0286
-Lula 1,2003-08-07,PPS,Esquerda,1,35,0.0286
-Lula 1,2003-08-07,PSB,Esquerda,1,35,0.0286
-Lula 1,2003-08-07,PTB,Direita,1,35,0.0286
-Lula 1,2003-08-07,PV,Centro,1,35,0.0286
-Lula 1,2004-01-27,PT,Esquerda,18,34,0.5294
-Lula 1,2004-01-27,Sem partido,Sem partido,7,34,0.2059
-Lula 1,2004-01-27,PMDB,Centro,3,34,0.0882
-Lula 1,2004-01-27,PCdoB,Esquerda,1,34,0.0294
-Lula 1,2004-01-27,PL,Direita,1,34,0.0294
-Lula 1,2004-01-27,PPS,Esquerda,1,34,0.0294
-Lula 1,2004-01-27,PSB,Esquerda,1,34,0.0294
-Lula 1,2004-01-27,PTB,Direita,1,34,0.0294
-Lula 1,2004-01-27,PV,Centro,1,34,0.0294
-Lula 1,2004-07-18,PT,Esquerda,18,34,0.5294
-Lula 1,2004-07-18,Sem partido,Sem partido,7,34,0.2059
-Lula 1,2004-07-18,PMDB,Centro,3,34,0.0882
-Lula 1,2004-07-18,PCdoB,Esquerda,1,34,0.0294
-Lula 1,2004-07-18,PL,Direita,1,34,0.0294
-Lula 1,2004-07-18,PPS,Esquerda,1,34,0.0294
-Lula 1,2004-07-18,PSB,Esquerda,1,34,0.0294
-Lula 1,2004-07-18,PTB,Direita,1,34,0.0294
-Lula 1,2004-07-18,PV,Centro,1,34,0.0294
-Lula 1,2005-01-08,PT,Esquerda,17,33,0.5152
-Lula 1,2005-01-08,Sem partido,Sem partido,6,33,0.1818
-Lula 1,2005-01-08,PMDB,Centro,3,33,0.0909
-Lula 1,2005-01-08,PL,Direita,2,33,0.0606
-Lula 1,2005-01-08,PCdoB,Esquerda,1,33,0.0303
-Lula 1,2005-01-08,PPS,Esquerda,1,33,0.0303
-Lula 1,2005-01-08,PSB,Esquerda,1,33,0.0303
-Lula 1,2005-01-08,PTB,Direita,1,33,0.0303
-Lula 1,2005-01-08,PV,Centro,1,33,0.0303
-Lula 1,2005-06-30,PT,Esquerda,17,33,0.5152
-Lula 1,2005-06-30,Sem partido,Sem partido,6,33,0.1818
-Lula 1,2005-06-30,PMDB,Centro,3,33,0.0909
-Lula 1,2005-06-30,PL,Direita,2,33,0.0606
-Lula 1,2005-06-30,PCdoB,Esquerda,1,33,0.0303
-Lula 1,2005-06-30,PPS,Esquerda,1,33,0.0303
-Lula 1,2005-06-30,PSB,Esquerda,1,33,0.0303
-Lula 1,2005-06-30,PTB,Direita,1,33,0.0303
-Lula 1,2005-06-30,PV,Centro,1,33,0.0303
-Lula 1,2005-12-20,PT,Esquerda,15,34,0.4412
-Lula 1,2005-12-20,Sem partido,Sem partido,8,34,0.2353
-Lula 1,2005-12-20,PMDB,Centro,3,34,0.0882
-Lula 1,2005-12-20,PL,Direita,2,34,0.0588
-Lula 1,2005-12-20,PCdoB,Esquerda,1,34,0.0294
-Lula 1,2005-12-20,PP,Direita,1,34,0.0294
-Lula 1,2005-12-20,PPS,Esquerda,1,34,0.0294
-Lula 1,2005-12-20,PSB,Esquerda,1,34,0.0294
-Lula 1,2005-12-20,PTB,Direita,1,34,0.0294
-Lula 1,2005-12-20,PV,Centro,1,34,0.0294
-Lula 1,2006-06-11,PT,Esquerda,15,34,0.4412
-Lula 1,2006-06-11,Sem partido,Sem partido,10,34,0.2941
-Lula 1,2006-06-11,PMDB,Centro,2,34,0.0588
-Lula 1,2006-06-11,PSB,Esquerda,2,34,0.0588
-Lula 1,2006-06-11,PCdoB,Esquerda,1,34,0.0294
-Lula 1,2006-06-11,PL,Direita,1,34,0.0294
-Lula 1,2006-06-11,PP,Direita,1,34,0.0294
-Lula 1,2006-06-11,PTB,Direita,1,34,0.0294
-Lula 1,2006-06-11,PV,Centro,1,34,0.0294
-Lula 1,2006-12-02,PT,Esquerda,15,34,0.4412
-Lula 1,2006-12-02,Sem partido,Sem partido,9,34,0.2647
-Lula 1,2006-12-02,PMDB,Centro,3,34,0.0882
-Lula 1,2006-12-02,PSB,Esquerda,2,34,0.0588
-Lula 1,2006-12-02,PCdoB,Esquerda,1,34,0.0294
-Lula 1,2006-12-02,PL,Direita,1,34,0.0294
-Lula 1,2006-12-02,PP,Direita,1,34,0.0294
-Lula 1,2006-12-02,PTB,Direita,1,34,0.0294
-Lula 1,2006-12-02,PV,Centro,1,34,0.0294
-Lula 2,2007-02-15,PT,Esquerda,15,35,0.4286
-Lula 2,2007-02-15,Sem partido,Sem partido,10,35,0.2857
-Lula 2,2007-02-15,PMDB,Centro,3,35,0.0857
-Lula 2,2007-02-15,PSB,Esquerda,2,35,0.0571
-Lula 2,2007-02-15,PCdoB,Esquerda,1,35,0.0286
-Lula 2,2007-02-15,PL,Direita,1,35,0.0286
-Lula 2,2007-02-15,PP,Direita,1,35,0.0286
-Lula 2,2007-02-15,PTB,Direita,1,35,0.0286
-Lula 2,2007-02-15,PV,Centro,1,35,0.0286
-Lula 2,2007-08-07,PT,Esquerda,15,36,0.4167
-Lula 2,2007-08-07,Sem partido,Sem partido,7,36,0.1944
-Lula 2,2007-08-07,PMDB,Centro,6,36,0.1667
-Lula 2,2007-08-07,PSB,Esquerda,2,36,0.0556
-Lula 2,2007-08-07,PCdoB,Esquerda,1,36,0.0278
-Lula 2,2007-08-07,PDT,Esquerda,1,36,0.0278
-Lula 2,2007-08-07,PP,Direita,1,36,0.0278
-Lula 2,2007-08-07,PR,Direita,1,36,0.0278
-Lula 2,2007-08-07,PTB,Direita,1,36,0.0278
-Lula 2,2007-08-07,PV,Centro,1,36,0.0278
-Lula 2,2008-01-27,PT,Esquerda,15,37,0.4054
-Lula 2,2008-01-27,PMDB,Centro,7,37,0.1892
-Lula 2,2008-01-27,Sem partido,Sem partido,7,37,0.1892
-Lula 2,2008-01-27,PSB,Esquerda,2,37,0.0541
-Lula 2,2008-01-27,PCdoB,Esquerda,1,37,0.027
-Lula 2,2008-01-27,PDT,Esquerda,1,37,0.027
-Lula 2,2008-01-27,PP,Direita,1,37,0.027
-Lula 2,2008-01-27,PR,Direita,1,37,0.027
-Lula 2,2008-01-27,PTB,Direita,1,37,0.027
-Lula 2,2008-01-27,PV,Centro,1,37,0.027
-Lula 2,2008-07-18,PT,Esquerda,14,37,0.3784
-Lula 2,2008-07-18,Sem partido,Sem partido,8,37,0.2162
-Lula 2,2008-07-18,PMDB,Centro,7,37,0.1892
-Lula 2,2008-07-18,PSB,Esquerda,2,37,0.0541
-Lula 2,2008-07-18,PCdoB,Esquerda,1,37,0.027
-Lula 2,2008-07-18,PDT,Esquerda,1,37,0.027
-Lula 2,2008-07-18,PP,Direita,1,37,0.027
-Lula 2,2008-07-18,PR,Direita,1,37,0.027
-Lula 2,2008-07-18,PTB,Direita,1,37,0.027
-Lula 2,2008-07-18,PV,Centro,1,37,0.027
-Lula 2,2009-01-08,PT,Esquerda,14,37,0.3784
-Lula 2,2009-01-08,Sem partido,Sem partido,8,37,0.2162
-Lula 2,2009-01-08,PMDB,Centro,7,37,0.1892
-Lula 2,2009-01-08,PSB,Esquerda,2,37,0.0541
-Lula 2,2009-01-08,PCdoB,Esquerda,1,37,0.027
-Lula 2,2009-01-08,PDT,Esquerda,1,37,0.027
-Lula 2,2009-01-08,PP,Direita,1,37,0.027
-Lula 2,2009-01-08,PR,Direita,1,37,0.027
-Lula 2,2009-01-08,PTB,Direita,1,37,0.027
-Lula 2,2009-01-08,PV,Centro,1,37,0.027
-Lula 2,2009-06-30,PT,Esquerda,14,36,0.3889
-Lula 2,2009-06-30,PMDB,Centro,7,36,0.1944
-Lula 2,2009-06-30,Sem partido,Sem partido,7,36,0.1944
-Lula 2,2009-06-30,PSB,Esquerda,2,36,0.0556
-Lula 2,2009-06-30,PCdoB,Esquerda,1,36,0.0278
-Lula 2,2009-06-30,PDT,Esquerda,1,36,0.0278
-Lula 2,2009-06-30,PP,Direita,1,36,0.0278
-Lula 2,2009-06-30,PR,Direita,1,36,0.0278
-Lula 2,2009-06-30,PTB,Direita,1,36,0.0278
-Lula 2,2009-06-30,PV,Centro,1,36,0.0278
-Lula 2,2009-12-20,PT,Esquerda,15,37,0.4054
-Lula 2,2009-12-20,Sem partido,Sem partido,8,37,0.2162
-Lula 2,2009-12-20,PMDB,Centro,7,37,0.1892
-Lula 2,2009-12-20,PSB,Esquerda,2,37,0.0541
-Lula 2,2009-12-20,PCdoB,Esquerda,1,37,0.027
-Lula 2,2009-12-20,PDT,Esquerda,1,37,0.027
-Lula 2,2009-12-20,PP,Direita,1,37,0.027
-Lula 2,2009-12-20,PR,Direita,1,37,0.027
-Lula 2,2009-12-20,PV,Centro,1,37,0.027
-Lula 2,2010-06-11,PT,Esquerda,13,37,0.3514
-Lula 2,2010-06-11,Sem partido,Sem partido,10,37,0.2703
-Lula 2,2010-06-11,PMDB,Centro,7,37,0.1892
-Lula 2,2010-06-11,PSB,Esquerda,2,37,0.0541
-Lula 2,2010-06-11,PCdoB,Esquerda,1,37,0.027
-Lula 2,2010-06-11,PDT,Esquerda,1,37,0.027
-Lula 2,2010-06-11,PP,Direita,1,37,0.027
-Lula 2,2010-06-11,PR,Direita,1,37,0.027
-Lula 2,2010-06-11,PV,Centro,1,37,0.027
-Lula 2,2010-12-02,PT,Esquerda,12,37,0.3243
-Lula 2,2010-12-02,Sem partido,Sem partido,11,37,0.2973
-Lula 2,2010-12-02,PMDB,Centro,7,37,0.1892
-Lula 2,2010-12-02,PSB,Esquerda,2,37,0.0541
-Lula 2,2010-12-02,PCdoB,Esquerda,1,37,0.027
-Lula 2,2010-12-02,PDT,Esquerda,1,37,0.027
-Lula 2,2010-12-02,PP,Direita,1,37,0.027
-Lula 2,2010-12-02,PR,Direita,1,37,0.027
-Lula 2,2010-12-02,PV,Centro,1,37,0.027
-Dilma 1,2011-02-15,PT,Esquerda,16,38,0.4211
-Dilma 1,2011-02-15,Sem partido,Sem partido,9,38,0.2368
-Dilma 1,2011-02-15,PMDB,Centro,6,38,0.1579
-Dilma 1,2011-02-15,PDT,Esquerda,2,38,0.0526
-Dilma 1,2011-02-15,PSB,Esquerda,2,38,0.0526
-Dilma 1,2011-02-15,PCdoB,Esquerda,1,38,0.0263
-Dilma 1,2011-02-15,PP,Direita,1,38,0.0263
-Dilma 1,2011-02-15,PR,Direita,1,38,0.0263
-Dilma 1,2011-08-07,PT,Esquerda,17,39,0.4359
-Dilma 1,2011-08-07,Sem partido,Sem partido,10,39,0.2564
-Dilma 1,2011-08-07,PMDB,Centro,5,39,0.1282
-Dilma 1,2011-08-07,PDT,Esquerda,2,39,0.0513
-Dilma 1,2011-08-07,PSB,Esquerda,2,39,0.0513
-Dilma 1,2011-08-07,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2011-08-07,PP,Direita,1,39,0.0256
-Dilma 1,2011-08-07,PR,Direita,1,39,0.0256
-Dilma 1,2012-01-27,PT,Esquerda,16,38,0.4211
-Dilma 1,2012-01-27,Sem partido,Sem partido,11,38,0.2895
-Dilma 1,2012-01-27,PMDB,Centro,5,38,0.1316
-Dilma 1,2012-01-27,PSB,Esquerda,2,38,0.0526
-Dilma 1,2012-01-27,PCdoB,Esquerda,1,38,0.0263
-Dilma 1,2012-01-27,PDT,Esquerda,1,38,0.0263
-Dilma 1,2012-01-27,PP,Direita,1,38,0.0263
-Dilma 1,2012-01-27,PR,Direita,1,38,0.0263
-Dilma 1,2012-07-18,PT,Esquerda,15,39,0.3846
-Dilma 1,2012-07-18,Sem partido,Sem partido,11,39,0.2821
-Dilma 1,2012-07-18,PMDB,Centro,5,39,0.1282
-Dilma 1,2012-07-18,PDT,Esquerda,2,39,0.0513
-Dilma 1,2012-07-18,PSB,Esquerda,2,39,0.0513
-Dilma 1,2012-07-18,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2012-07-18,PP,Direita,1,39,0.0256
-Dilma 1,2012-07-18,PR,Direita,1,39,0.0256
-Dilma 1,2012-07-18,PRB,Direita,1,39,0.0256
-Dilma 1,2013-01-08,PT,Esquerda,16,39,0.4103
-Dilma 1,2013-01-08,Sem partido,Sem partido,10,39,0.2564
-Dilma 1,2013-01-08,PMDB,Centro,5,39,0.1282
-Dilma 1,2013-01-08,PDT,Esquerda,2,39,0.0513
-Dilma 1,2013-01-08,PSB,Esquerda,2,39,0.0513
-Dilma 1,2013-01-08,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2013-01-08,PP,Direita,1,39,0.0256
-Dilma 1,2013-01-08,PR,Direita,1,39,0.0256
-Dilma 1,2013-01-08,PRB,Direita,1,39,0.0256
-Dilma 1,2013-06-30,PT,Esquerda,16,39,0.4103
-Dilma 1,2013-06-30,Sem partido,Sem partido,10,39,0.2564
-Dilma 1,2013-06-30,PMDB,Centro,5,39,0.1282
-Dilma 1,2013-06-30,PSB,Esquerda,2,39,0.0513
-Dilma 1,2013-06-30,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2013-06-30,PDT,Esquerda,1,39,0.0256
-Dilma 1,2013-06-30,PP,Direita,1,39,0.0256
-Dilma 1,2013-06-30,PR,Direita,1,39,0.0256
-Dilma 1,2013-06-30,PRB,Direita,1,39,0.0256
-Dilma 1,2013-06-30,PSD,Direita,1,39,0.0256
-Dilma 1,2013-12-20,PT,Esquerda,16,39,0.4103
-Dilma 1,2013-12-20,Sem partido,Sem partido,12,39,0.3077
-Dilma 1,2013-12-20,PMDB,Centro,5,39,0.1282
-Dilma 1,2013-12-20,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2013-12-20,PDT,Esquerda,1,39,0.0256
-Dilma 1,2013-12-20,PP,Direita,1,39,0.0256
-Dilma 1,2013-12-20,PR,Direita,1,39,0.0256
-Dilma 1,2013-12-20,PRB,Direita,1,39,0.0256
-Dilma 1,2013-12-20,PSD,Direita,1,39,0.0256
-Dilma 1,2014-06-11,PT,Esquerda,15,39,0.3846
-Dilma 1,2014-06-11,Sem partido,Sem partido,14,39,0.359
-Dilma 1,2014-06-11,PMDB,Centro,4,39,0.1026
-Dilma 1,2014-06-11,PCdoB,Esquerda,1,39,0.0256
-Dilma 1,2014-06-11,PDT,Esquerda,1,39,0.0256
-Dilma 1,2014-06-11,PP,Direita,1,39,0.0256
-Dilma 1,2014-06-11,PR,Direita,1,39,0.0256
-Dilma 1,2014-06-11,PRB,Direita,1,39,0.0256
-Dilma 1,2014-06-11,PSD,Direita,1,39,0.0256
-Dilma 1,2014-12-02,PT,Esquerda,14,38,0.3684
-Dilma 1,2014-12-02,Sem partido,Sem partido,13,38,0.3421
-Dilma 1,2014-12-02,PMDB,Centro,4,38,0.1053
-Dilma 1,2014-12-02,PR,Direita,2,38,0.0526
-Dilma 1,2014-12-02,PCdoB,Esquerda,1,38,0.0263
-Dilma 1,2014-12-02,PDT,Esquerda,1,38,0.0263
-Dilma 1,2014-12-02,PP,Direita,1,38,0.0263
-Dilma 1,2014-12-02,PRB,Direita,1,38,0.0263
-Dilma 1,2014-12-02,PSD,Direita,1,38,0.0263
-Dilma 2,2015-02-15,PT,Esquerda,13,39,0.3333
-Dilma 2,2015-02-15,Sem partido,Sem partido,12,39,0.3077
-Dilma 2,2015-02-15,PMDB,Centro,5,39,0.1282
-Dilma 2,2015-02-15,PSD,Direita,2,39,0.0513
-Dilma 2,2015-02-15,PCdoB,Esquerda,1,39,0.0256
-Dilma 2,2015-02-15,PDT,Esquerda,1,39,0.0256
-Dilma 2,2015-02-15,PP,Direita,1,39,0.0256
-Dilma 2,2015-02-15,PR,Direita,1,39,0.0256
-Dilma 2,2015-02-15,PRB,Direita,1,39,0.0256
-Dilma 2,2015-02-15,PROS,Centro,1,39,0.0256
-Dilma 2,2015-02-15,PTB,Direita,1,39,0.0256
-Dilma 2,2015-09-14,PT,Esquerda,13,38,0.3421
-Dilma 2,2015-09-14,Sem partido,Sem partido,11,38,0.2895
-Dilma 2,2015-09-14,PMDB,Centro,6,38,0.1579
-Dilma 2,2015-09-14,PSD,Direita,2,38,0.0526
-Dilma 2,2015-09-14,PCdoB,Esquerda,1,38,0.0263
-Dilma 2,2015-09-14,PDT,Esquerda,1,38,0.0263
-Dilma 2,2015-09-14,PP,Direita,1,38,0.0263
-Dilma 2,2015-09-14,PR,Direita,1,38,0.0263
-Dilma 2,2015-09-14,PRB,Direita,1,38,0.0263
-Dilma 2,2015-09-14,PTB,Direita,1,38,0.0263
-Dilma 2,2016-04-12,PT,Esquerda,8,28,0.2857
-Dilma 2,2016-04-12,Sem partido,Sem partido,8,28,0.2857
-Dilma 2,2016-04-12,PMDB,Centro,6,28,0.2143
-Dilma 2,2016-04-12,PCdoB,Esquerda,1,28,0.0357
-Dilma 2,2016-04-12,PDT,Esquerda,1,28,0.0357
-Dilma 2,2016-04-12,PP,Direita,1,28,0.0357
-Dilma 2,2016-04-12,PR,Direita,1,28,0.0357
-Dilma 2,2016-04-12,PSD,Direita,1,28,0.0357
-Dilma 2,2016-04-12,PTB,Direita,1,28,0.0357
-Temer,2016-06-26,PMDB,Centro,6,24,0.25
-Temer,2016-06-26,Sem partido,Sem partido,4,24,0.1667
-Temer,2016-06-26,PSDB,Centro,3,24,0.125
-Temer,2016-06-26,PP,Direita,2,24,0.0833
-Temer,2016-06-26,PSD,Direita,2,24,0.0833
-Temer,2016-06-26,DEM,Direita,1,24,0.0417
-Temer,2016-06-26,PPS,Esquerda,1,24,0.0417
-Temer,2016-06-26,PR,Direita,1,24,0.0417
-Temer,2016-06-26,PRB,Direita,1,24,0.0417
-Temer,2016-06-26,PSB,Esquerda,1,24,0.0417
-Temer,2016-06-26,PTB,Direita,1,24,0.0417
-Temer,2016-06-26,PV,Centro,1,24,0.0417
-Temer,2016-12-20,PMDB,Centro,5,24,0.2083
-Temer,2016-12-20,PSDB,Centro,4,24,0.1667
-Temer,2016-12-20,Sem partido,Sem partido,3,24,0.125
-Temer,2016-12-20,PP,Direita,2,24,0.0833
-Temer,2016-12-20,PPS,Esquerda,2,24,0.0833
-Temer,2016-12-20,PSD,Direita,2,24,0.0833
-Temer,2016-12-20,DEM,Direita,1,24,0.0417
-Temer,2016-12-20,PR,Direita,1,24,0.0417
-Temer,2016-12-20,PRB,Direita,1,24,0.0417
-Temer,2016-12-20,PSB,Esquerda,1,24,0.0417
-Temer,2016-12-20,PTB,Direita,1,24,0.0417
-Temer,2016-12-20,PV,Centro,1,24,0.0417
-Temer,2017-06-16,PMDB,Centro,7,27,0.2593
-Temer,2017-06-16,PSDB,Centro,5,27,0.1852
-Temer,2017-06-16,Sem partido,Sem partido,4,27,0.1481
-Temer,2017-06-16,PP,Direita,2,27,0.0741
-Temer,2017-06-16,PSD,Direita,2,27,0.0741
-Temer,2017-06-16,DEM,Direita,1,27,0.037
-Temer,2017-06-16,PPS,Esquerda,1,27,0.037
-Temer,2017-06-16,PR,Direita,1,27,0.037
-Temer,2017-06-16,PRB,Direita,1,27,0.037
-Temer,2017-06-16,PSB,Esquerda,1,27,0.037
-Temer,2017-06-16,PTB,Direita,1,27,0.037
-Temer,2017-06-16,PV,Centro,1,27,0.037
-Temer,2017-12-11,PMDB,Centro,7,28,0.25
-Temer,2017-12-11,Sem partido,Sem partido,5,28,0.1786
-Temer,2017-12-11,PSDB,Centro,4,28,0.1429
-Temer,2017-12-11,PP,Direita,3,28,0.1071
-Temer,2017-12-11,PSD,Direita,2,28,0.0714
-Temer,2017-12-11,DEM,Direita,1,28,0.0357
-Temer,2017-12-11,PPS,Esquerda,1,28,0.0357
-Temer,2017-12-11,PR,Direita,1,28,0.0357
-Temer,2017-12-11,PRB,Direita,1,28,0.0357
-Temer,2017-12-11,PSB,Esquerda,1,28,0.0357
-Temer,2017-12-11,PTB,Direita,1,28,0.0357
-Temer,2017-12-11,PV,Centro,1,28,0.0357
-Temer,2018-06-07,Sem partido,Sem partido,15,28,0.5357
-Temer,2018-06-07,PP,Direita,3,28,0.1071
-Temer,2018-06-07,PMDB,Centro,2,28,0.0714
-Temer,2018-06-07,PSDB,Centro,2,28,0.0714
-Temer,2018-06-07,MDB,Centro,1,28,0.0357
-Temer,2018-06-07,PODE,Direita,1,28,0.0357
-Temer,2018-06-07,PPS,Esquerda,1,28,0.0357
-Temer,2018-06-07,PRB,Direita,1,28,0.0357
-Temer,2018-06-07,PSD,Direita,1,28,0.0357
-Temer,2018-06-07,PV,Centro,1,28,0.0357
-Temer,2018-12-02,Sem partido,Sem partido,16,30,0.5333
-Temer,2018-12-02,PP,Direita,3,30,0.1
-Temer,2018-12-02,PMDB,Centro,2,30,0.0667
-Temer,2018-12-02,PSDB,Centro,2,30,0.0667
-Temer,2018-12-02,DEM,Direita,1,30,0.0333
-Temer,2018-12-02,MDB,Centro,1,30,0.0333
-Temer,2018-12-02,PODE,Direita,1,30,0.0333
-Temer,2018-12-02,PPS,Esquerda,1,30,0.0333
-Temer,2018-12-02,PRB,Direita,1,30,0.0333
-Temer,2018-12-02,PSD,Direita,1,30,0.0333
-Temer,2018-12-02,PV,Centro,1,30,0.0333
-Bolsonaro,2019-02-15,Sem partido,Sem partido,11,21,0.5238
-Bolsonaro,2019-02-15,DEM,Direita,3,21,0.1429
-Bolsonaro,2019-02-15,PSL,Direita,3,21,0.1429
-Bolsonaro,2019-02-15,MDB,Centro,1,21,0.0476
-Bolsonaro,2019-02-15,NOVO,Direita,1,21,0.0476
-Bolsonaro,2019-02-15,PP,Direita,1,21,0.0476
-Bolsonaro,2019-02-15,Patriota,Direita,1,21,0.0476
-Bolsonaro,2019-08-07,Sem partido,Sem partido,13,22,0.5909
-Bolsonaro,2019-08-07,DEM,Direita,3,22,0.1364
-Bolsonaro,2019-08-07,PSL,Direita,2,22,0.0909
-Bolsonaro,2019-08-07,MDB,Centro,1,22,0.0455
-Bolsonaro,2019-08-07,NOVO,Direita,1,22,0.0455
-Bolsonaro,2019-08-07,PP,Direita,1,22,0.0455
-Bolsonaro,2019-08-07,Patriota,Direita,1,22,0.0455
-Bolsonaro,2020-01-27,Sem partido,Sem partido,13,22,0.5909
-Bolsonaro,2020-01-27,DEM,Direita,3,22,0.1364
-Bolsonaro,2020-01-27,PSL,Direita,2,22,0.0909
-Bolsonaro,2020-01-27,MDB,Centro,1,22,0.0455
-Bolsonaro,2020-01-27,NOVO,Direita,1,22,0.0455
-Bolsonaro,2020-01-27,PP,Direita,1,22,0.0455
-Bolsonaro,2020-01-27,Patriota,Direita,1,22,0.0455
-Bolsonaro,2020-07-18,Sem partido,Sem partido,14,23,0.6087
-Bolsonaro,2020-07-18,DEM,Direita,2,23,0.087
-Bolsonaro,2020-07-18,PSL,Direita,2,23,0.087
-Bolsonaro,2020-07-18,NOVO,Direita,1,23,0.0435
-Bolsonaro,2020-07-18,PP,Direita,1,23,0.0435
-Bolsonaro,2020-07-18,PSD,Direita,1,23,0.0435
-Bolsonaro,2020-07-18,PSDB,Centro,1,23,0.0435
-Bolsonaro,2020-07-18,Patriota,Direita,1,23,0.0435
-Bolsonaro,2021-01-08,Sem partido,Sem partido,13,22,0.5909
-Bolsonaro,2021-01-08,DEM,Direita,2,22,0.0909
-Bolsonaro,2021-01-08,NOVO,Direita,1,22,0.0455
-Bolsonaro,2021-01-08,PP,Direita,1,22,0.0455
-Bolsonaro,2021-01-08,PSC,Direita,1,22,0.0455
-Bolsonaro,2021-01-08,PSD,Direita,1,22,0.0455
-Bolsonaro,2021-01-08,PSDB,Centro,1,22,0.0455
-Bolsonaro,2021-01-08,PSL,Direita,1,22,0.0455
-Bolsonaro,2021-01-08,Patriota,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,Sem partido,Sem partido,11,22,0.5
-Bolsonaro,2021-06-30,DEM,Direita,2,22,0.0909
-Bolsonaro,2021-06-30,PSL,Direita,2,22,0.0909
-Bolsonaro,2021-06-30,PL,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,PP,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,PSC,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,PSD,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,PSDB,Centro,1,22,0.0455
-Bolsonaro,2021-06-30,Patriota,Direita,1,22,0.0455
-Bolsonaro,2021-06-30,Republicanos,Direita,1,22,0.0455
-Bolsonaro,2021-12-20,Sem partido,Sem partido,10,23,0.4348
-Bolsonaro,2021-12-20,DEM,Direita,2,23,0.087
-Bolsonaro,2021-12-20,PP,Direita,2,23,0.087
-Bolsonaro,2021-12-20,PSL,Direita,2,23,0.087
-Bolsonaro,2021-12-20,Não localizado,Não localizado,1,23,0.0435
-Bolsonaro,2021-12-20,PL,Direita,1,23,0.0435
-Bolsonaro,2021-12-20,PSC,Direita,1,23,0.0435
-Bolsonaro,2021-12-20,PSD,Direita,1,23,0.0435
-Bolsonaro,2021-12-20,PSDB,Centro,1,23,0.0435
-Bolsonaro,2021-12-20,Patriota,Direita,1,23,0.0435
-Bolsonaro,2021-12-20,Republicanos,Direita,1,23,0.0435
-Bolsonaro,2022-06-11,Sem partido,Sem partido,16,23,0.6957
-Bolsonaro,2022-06-11,PSD,Direita,2,23,0.087
-Bolsonaro,2022-06-11,Não localizado,Não localizado,1,23,0.0435
-Bolsonaro,2022-06-11,PP,Direita,1,23,0.0435
-Bolsonaro,2022-06-11,PSL,Direita,1,23,0.0435
-Bolsonaro,2022-06-11,Patriota,Direita,1,23,0.0435
-Bolsonaro,2022-06-11,Republicanos,Direita,1,23,0.0435
-Bolsonaro,2022-12-02,Sem partido,Sem partido,16,23,0.6957
-Bolsonaro,2022-12-02,PSD,Direita,2,23,0.087
-Bolsonaro,2022-12-02,Não localizado,Não localizado,1,23,0.0435
-Bolsonaro,2022-12-02,PP,Direita,1,23,0.0435
-Bolsonaro,2022-12-02,PSL,Direita,1,23,0.0435
-Bolsonaro,2022-12-02,Patriota,Direita,1,23,0.0435
-Bolsonaro,2022-12-02,Republicanos,Direita,1,23,0.0435
-Lula 3,2023-02-15,PT,Esquerda,11,37,0.2973
-Lula 3,2023-02-15,Sem partido,Sem partido,9,37,0.2432
-Lula 3,2023-02-15,MDB,Centro,3,37,0.0811
-Lula 3,2023-02-15,PSB,Esquerda,3,37,0.0811
-Lula 3,2023-02-15,PSD,Direita,3,37,0.0811
-Lula 3,2023-02-15,PDT,Esquerda,2,37,0.0541
-Lula 3,2023-02-15,União Brasil,Direita,2,37,0.0541
-Lula 3,2023-02-15,Não localizado,Não localizado,1,37,0.027
-Lula 3,2023-02-15,PCdoB,Esquerda,1,37,0.027
-Lula 3,2023-02-15,PSOL,Esquerda,1,37,0.027
-Lula 3,2023-02-15,REDE,Esquerda,1,37,0.027
-Lula 3,2023-08-07,PT,Esquerda,11,37,0.2973
-Lula 3,2023-08-07,Sem partido,Sem partido,9,37,0.2432
-Lula 3,2023-08-07,MDB,Centro,3,37,0.0811
-Lula 3,2023-08-07,PSB,Esquerda,3,37,0.0811
-Lula 3,2023-08-07,PSD,Direita,3,37,0.0811
-Lula 3,2023-08-07,PDT,Esquerda,2,37,0.0541
-Lula 3,2023-08-07,União Brasil,Direita,2,37,0.0541
-Lula 3,2023-08-07,Não localizado,Não localizado,1,37,0.027
-Lula 3,2023-08-07,PCdoB,Esquerda,1,37,0.027
-Lula 3,2023-08-07,PSOL,Esquerda,1,37,0.027
-Lula 3,2023-08-07,REDE,Esquerda,1,37,0.027
-Lula 3,2024-01-28,PT,Esquerda,11,38,0.2895
-Lula 3,2024-01-28,Sem partido,Sem partido,8,38,0.2105
-Lula 3,2024-01-28,MDB,Centro,3,38,0.0789
-Lula 3,2024-01-28,PSB,Esquerda,3,38,0.0789
-Lula 3,2024-01-28,PSD,Direita,3,38,0.0789
-Lula 3,2024-01-28,PDT,Esquerda,2,38,0.0526
-Lula 3,2024-01-28,União Brasil,Direita,2,38,0.0526
-Lula 3,2024-01-28,Não localizado,Não localizado,1,38,0.0263
-Lula 3,2024-01-28,PCdoB,Esquerda,1,38,0.0263
-Lula 3,2024-01-28,PP,Direita,1,38,0.0263
-Lula 3,2024-01-28,PSOL,Esquerda,1,38,0.0263
-Lula 3,2024-01-28,REDE,Esquerda,1,38,0.0263
-Lula 3,2024-01-28,Republicanos,Direita,1,38,0.0263
-Lula 3,2024-07-20,PT,Esquerda,11,38,0.2895
-Lula 3,2024-07-20,Sem partido,Sem partido,9,38,0.2368
-Lula 3,2024-07-20,MDB,Centro,3,38,0.0789
-Lula 3,2024-07-20,PSD,Direita,3,38,0.0789
-Lula 3,2024-07-20,PDT,Esquerda,2,38,0.0526
-Lula 3,2024-07-20,PSB,Esquerda,2,38,0.0526
-Lula 3,2024-07-20,União Brasil,Direita,2,38,0.0526
-Lula 3,2024-07-20,Não localizado,Não localizado,1,38,0.0263
-Lula 3,2024-07-20,PCdoB,Esquerda,1,38,0.0263
-Lula 3,2024-07-20,PP,Direita,1,38,0.0263
-Lula 3,2024-07-20,PSOL,Esquerda,1,38,0.0263
-Lula 3,2024-07-20,REDE,Esquerda,1,38,0.0263
-Lula 3,2024-07-20,Republicanos,Direita,1,38,0.0263
-Lula 3,2025-01-10,PT,Esquerda,11,38,0.2895
-Lula 3,2025-01-10,Sem partido,Sem partido,9,38,0.2368
-Lula 3,2025-01-10,MDB,Centro,3,38,0.0789
-Lula 3,2025-01-10,PSD,Direita,3,38,0.0789
-Lula 3,2025-01-10,PDT,Esquerda,2,38,0.0526
-Lula 3,2025-01-10,PSB,Esquerda,2,38,0.0526
-Lula 3,2025-01-10,União Brasil,Direita,2,38,0.0526
-Lula 3,2025-01-10,Não localizado,Não localizado,1,38,0.0263
-Lula 3,2025-01-10,PCdoB,Esquerda,1,38,0.0263
-Lula 3,2025-01-10,PP,Direita,1,38,0.0263
-Lula 3,2025-01-10,PSOL,Esquerda,1,38,0.0263
-Lula 3,2025-01-10,REDE,Esquerda,1,38,0.0263
-Lula 3,2025-01-10,Republicanos,Direita,1,38,0.0263
-Lula 3,2025-07-02,PT,Esquerda,12,38,0.3158
-Lula 3,2025-07-02,Sem partido,Sem partido,9,38,0.2368
-Lula 3,2025-07-02,MDB,Centro,3,38,0.0789
-Lula 3,2025-07-02,PSD,Direita,3,38,0.0789
-Lula 3,2025-07-02,PDT,Esquerda,2,38,0.0526
-Lula 3,2025-07-02,PSB,Esquerda,2,38,0.0526
-Lula 3,2025-07-02,Não localizado,Não localizado,1,38,0.0263
-Lula 3,2025-07-02,PCdoB,Esquerda,1,38,0.0263
-Lula 3,2025-07-02,PP,Direita,1,38,0.0263
-Lula 3,2025-07-02,PSOL,Esquerda,1,38,0.0263
-Lula 3,2025-07-02,REDE,Esquerda,1,38,0.0263
-Lula 3,2025-07-02,Republicanos,Direita,1,38,0.0263
-Lula 3,2025-07-02,União Brasil,Direita,1,38,0.0263
-Lula 3,2025-12-23,PT,Esquerda,11,38,0.2895
-Lula 3,2025-12-23,Sem partido,Sem partido,10,38,0.2632
-Lula 3,2025-12-23,MDB,Centro,3,38,0.0789
-Lula 3,2025-12-23,PSD,Direita,3,38,0.0789
-Lula 3,2025-12-23,PDT,Esquerda,2,38,0.0526
-Lula 3,2025-12-23,PSB,Esquerda,2,38,0.0526
-Lula 3,2025-12-23,PSOL,Esquerda,2,38,0.0526
-Lula 3,2025-12-23,Não localizado,Não localizado,1,38,0.0263
-Lula 3,2025-12-23,PCdoB,Esquerda,1,38,0.0263
-Lula 3,2025-12-23,PP,Direita,1,38,0.0263
-Lula 3,2025-12-23,REDE,Esquerda,1,38,0.0263
-Lula 3,2025-12-23,Republicanos,Direita,1,38,0.0263
-Lula 3,2026-06-15,Sem partido,Sem partido,22,39,0.5641
-Lula 3,2026-06-15,PT,Esquerda,7,39,0.1795
-Lula 3,2026-06-15,Não localizado,Não localizado,3,39,0.0769
-Lula 3,2026-06-15,PDT,Esquerda,2,39,0.0513
-Lula 3,2026-06-15,PSD,Direita,2,39,0.0513
-Lula 3,2026-06-15,PCdoB,Esquerda,1,39,0.0256
-Lula 3,2026-06-15,PSB,Esquerda,1,39,0.0256
-Lula 3,2026-06-15,PSOL,Esquerda,1,39,0.0256
-Lula 3,2026-12-06,Sem partido,Sem partido,22,39,0.5641
-Lula 3,2026-12-06,PT,Esquerda,7,39,0.1795
-Lula 3,2026-12-06,Não localizado,Não localizado,3,39,0.0769
-Lula 3,2026-12-06,PDT,Esquerda,2,39,0.0513
-Lula 3,2026-12-06,PSD,Direita,2,39,0.0513
-Lula 3,2026-12-06,PCdoB,Esquerda,1,39,0.0256
-Lula 3,2026-12-06,PSB,Esquerda,1,39,0.0256
-Lula 3,2026-12-06,PSOL,Esquerda,1,39,0.0256
-Lula 4,2027-01-05,PT,Esquerda,19,41,0.4634
-Lula 4,2027-01-05,Sem partido,Sem partido,8,41,0.1951
-Lula 4,2027-01-05,MDB,Centro,3,41,0.0732
-Lula 4,2027-01-05,PP,Direita,2,41,0.0488
-Lula 4,2027-01-05,PSB,Esquerda,2,41,0.0488
-Lula 4,2027-01-05,PSD,Direita,2,41,0.0488
-Lula 4,2027-01-05,União Brasil,Direita,2,41,0.0488
-Lula 4,2027-01-05,Não localizado,Não localizado,1,41,0.0244
-Lula 4,2027-01-05,PCdoB,Esquerda,1,41,0.0244
-Lula 4,2027-01-05,Republicanos,Direita,1,41,0.0244
+governo,data,partido,bloco,ministros,titulares,participacao,filiados,participacao_filiados
+Sarney,1985-04-29,PMDB,Centro,9,28,0.3214,14,0.6429
+Sarney,1985-04-29,Não localizado,Não localizado,7,28,0.25,14,
+Sarney,1985-04-29,Sem partido,Sem partido,7,28,0.25,14,
+Sarney,1985-04-29,PFL,Direita,4,28,0.1429,14,0.2857
+Sarney,1985-04-29,PDS,Direita,1,28,0.0357,14,0.0714
+Sarney,1985-10-21,PMDB,Centro,9,28,0.3214,14,0.6429
+Sarney,1985-10-21,Não localizado,Não localizado,8,28,0.2857,14,
+Sarney,1985-10-21,Sem partido,Sem partido,6,28,0.2143,14,
+Sarney,1985-10-21,PFL,Direita,4,28,0.1429,14,0.2857
+Sarney,1985-10-21,PDS,Direita,1,28,0.0357,14,0.0714
+Sarney,1986-04-14,PMDB,Centro,9,28,0.3214,14,0.6429
+Sarney,1986-04-14,Não localizado,Não localizado,8,28,0.2857,14,
+Sarney,1986-04-14,Sem partido,Sem partido,6,28,0.2143,14,
+Sarney,1986-04-14,PFL,Direita,4,28,0.1429,14,0.2857
+Sarney,1986-04-14,PDS,Direita,1,28,0.0357,14,0.0714
+Sarney,1986-10-06,PMDB,Centro,10,28,0.3571,15,0.6667
+Sarney,1986-10-06,Não localizado,Não localizado,7,28,0.25,15,
+Sarney,1986-10-06,Sem partido,Sem partido,6,28,0.2143,15,
+Sarney,1986-10-06,PFL,Direita,4,28,0.1429,15,0.2667
+Sarney,1986-10-06,PDS,Direita,1,28,0.0357,15,0.0667
+Sarney,1987-03-30,PMDB,Centro,11,28,0.3929,16,0.6875
+Sarney,1987-03-30,Não localizado,Não localizado,6,28,0.2143,16,
+Sarney,1987-03-30,Sem partido,Sem partido,6,28,0.2143,16,
+Sarney,1987-03-30,PFL,Direita,4,28,0.1429,16,0.25
+Sarney,1987-03-30,PDS,Direita,1,28,0.0357,16,0.0625
+Sarney,1987-09-21,PMDB,Centro,11,27,0.4074,16,0.6875
+Sarney,1987-09-21,Sem partido,Sem partido,6,27,0.2222,16,
+Sarney,1987-09-21,Não localizado,Não localizado,5,27,0.1852,16,
+Sarney,1987-09-21,PFL,Direita,4,27,0.1481,16,0.25
+Sarney,1987-09-21,PDS,Direita,1,27,0.037,16,0.0625
+Sarney,1988-03-14,PMDB,Centro,10,28,0.3571,15,0.6667
+Sarney,1988-03-14,Sem partido,Sem partido,7,28,0.25,15,
+Sarney,1988-03-14,Não localizado,Não localizado,6,28,0.2143,15,
+Sarney,1988-03-14,PFL,Direita,4,28,0.1429,15,0.2667
+Sarney,1988-03-14,PDS,Direita,1,28,0.0357,15,0.0667
+Sarney,1988-09-05,PMDB,Centro,8,27,0.2963,13,0.6154
+Sarney,1988-09-05,Não localizado,Não localizado,7,27,0.2593,13,
+Sarney,1988-09-05,Sem partido,Sem partido,7,27,0.2593,13,
+Sarney,1988-09-05,PFL,Direita,4,27,0.1481,13,0.3077
+Sarney,1988-09-05,PDS,Direita,1,27,0.037,13,0.0769
+Sarney,1989-02-27,Sem partido,Sem partido,8,23,0.3478,8,
+Sarney,1989-02-27,Não localizado,Não localizado,7,23,0.3043,8,
+Sarney,1989-02-27,PMDB,Centro,5,23,0.2174,8,0.625
+Sarney,1989-02-27,PFL,Direita,2,23,0.087,8,0.25
+Sarney,1989-02-27,PDS,Direita,1,23,0.0435,8,0.125
+Sarney,1989-08-21,Não localizado,Não localizado,8,23,0.3478,8,
+Sarney,1989-08-21,Sem partido,Sem partido,7,23,0.3043,8,
+Sarney,1989-08-21,PMDB,Centro,5,23,0.2174,8,0.625
+Sarney,1989-08-21,PFL,Direita,2,23,0.087,8,0.25
+Sarney,1989-08-21,PDS,Direita,1,23,0.0435,8,0.125
+Sarney,1990-02-13,Sem partido,Sem partido,7,22,0.3182,9,
+Sarney,1990-02-13,Não localizado,Não localizado,6,22,0.2727,9,
+Sarney,1990-02-13,PMDB,Centro,6,22,0.2727,9,0.6667
+Sarney,1990-02-13,PFL,Direita,2,22,0.0909,9,0.2222
+Sarney,1990-02-13,PDS,Direita,1,22,0.0455,9,0.1111
+Collor,1990-04-29,Sem partido,Sem partido,19,23,0.8261,4,
+Collor,1990-04-29,PFL,Direita,2,23,0.087,4,0.5
+Collor,1990-04-29,PMDB,Centro,1,23,0.0435,4,0.25
+Collor,1990-04-29,PTB,Direita,1,23,0.0435,4,0.25
+Collor,1990-10-17,Sem partido,Sem partido,19,23,0.8261,4,
+Collor,1990-10-17,PFL,Direita,2,23,0.087,4,0.5
+Collor,1990-10-17,PDS,Direita,1,23,0.0435,4,0.25
+Collor,1990-10-17,PTB,Direita,1,23,0.0435,4,0.25
+Collor,1991-04-06,Sem partido,Sem partido,19,23,0.8261,4,
+Collor,1991-04-06,PFL,Direita,2,23,0.087,4,0.5
+Collor,1991-04-06,PDS,Direita,1,23,0.0435,4,0.25
+Collor,1991-04-06,PTB,Direita,1,23,0.0435,4,0.25
+Collor,1991-09-25,Sem partido,Sem partido,20,24,0.8333,4,
+Collor,1991-09-25,PFL,Direita,2,24,0.0833,4,0.5
+Collor,1991-09-25,PDS,Direita,1,24,0.0417,4,0.25
+Collor,1991-09-25,PTB,Direita,1,24,0.0417,4,0.25
+Collor,1992-03-14,Sem partido,Sem partido,20,23,0.8696,3,
+Collor,1992-03-14,PFL,Direita,2,23,0.087,3,0.6667
+Collor,1992-03-14,PDS,Direita,1,23,0.0435,3,0.3333
+Collor,1992-09-02,Sem partido,Sem partido,17,26,0.6538,9,
+Collor,1992-09-02,PFL,Direita,5,26,0.1923,9,0.5556
+Collor,1992-09-02,PDS,Direita,1,26,0.0385,9,0.1111
+Collor,1992-09-02,PL,Direita,1,26,0.0385,9,0.1111
+Collor,1992-09-02,PSDB,Centro,1,26,0.0385,9,0.1111
+Collor,1992-09-02,PTB,Direita,1,26,0.0385,9,0.1111
+Itamar,1992-11-16,Sem partido,Sem partido,13,27,0.4815,14,
+Itamar,1992-11-16,PSDB,Centro,4,27,0.1481,14,0.2857
+Itamar,1992-11-16,PFL,Direita,3,27,0.1111,14,0.2143
+Itamar,1992-11-16,PMDB,Centro,3,27,0.1111,14,0.2143
+Itamar,1992-11-16,PSB,Esquerda,2,27,0.0741,14,0.1429
+Itamar,1992-11-16,PDT,Esquerda,1,27,0.037,14,0.0714
+Itamar,1992-11-16,PTB,Direita,1,27,0.037,14,0.0714
+Itamar,1993-05-21,Sem partido,Sem partido,14,27,0.5185,13,
+Itamar,1993-05-21,PSDB,Centro,4,27,0.1481,13,0.3077
+Itamar,1993-05-21,PMDB,Centro,3,27,0.1111,13,0.2308
+Itamar,1993-05-21,PFL,Direita,2,27,0.0741,13,0.1538
+Itamar,1993-05-21,PSB,Esquerda,2,27,0.0741,13,0.1538
+Itamar,1993-05-21,PDT,Esquerda,1,27,0.037,13,0.0769
+Itamar,1993-05-21,PTB,Direita,1,27,0.037,13,0.0769
+Itamar,1993-11-24,Sem partido,Sem partido,16,28,0.5714,12,
+Itamar,1993-11-24,PMDB,Centro,4,28,0.1429,12,0.3333
+Itamar,1993-11-24,PSDB,Centro,3,28,0.1071,12,0.25
+Itamar,1993-11-24,PFL,Direita,2,28,0.0714,12,0.1667
+Itamar,1993-11-24,PDT,Esquerda,1,28,0.0357,12,0.0833
+Itamar,1993-11-24,PP,Direita,1,28,0.0357,12,0.0833
+Itamar,1993-11-24,PTB,Direita,1,28,0.0357,12,0.0833
+Itamar,1994-05-29,Sem partido,Sem partido,22,28,0.7857,6,
+Itamar,1994-05-29,PMDB,Centro,3,28,0.1071,6,0.5
+Itamar,1994-05-29,PFL,Direita,1,28,0.0357,6,0.1667
+Itamar,1994-05-29,PP,Direita,1,28,0.0357,6,0.1667
+Itamar,1994-05-29,PSDB,Centro,1,28,0.0357,6,0.1667
+Itamar,1994-12-02,Sem partido,Sem partido,20,27,0.7407,7,
+Itamar,1994-12-02,PMDB,Centro,3,27,0.1111,7,0.4286
+Itamar,1994-12-02,PSDB,Centro,2,27,0.0741,7,0.2857
+Itamar,1994-12-02,PFL,Direita,1,27,0.037,7,0.1429
+Itamar,1994-12-02,PP,Direita,1,27,0.037,7,0.1429
+FHC 1,1995-02-15,Sem partido,Sem partido,18,28,0.6429,10,
+FHC 1,1995-02-15,PSDB,Centro,5,28,0.1786,10,0.5
+FHC 1,1995-02-15,PFL,Direita,2,28,0.0714,10,0.2
+FHC 1,1995-02-15,PMDB,Centro,2,28,0.0714,10,0.2
+FHC 1,1995-02-15,PTB,Direita,1,28,0.0357,10,0.1
+FHC 1,1995-08-07,Sem partido,Sem partido,18,28,0.6429,10,
+FHC 1,1995-08-07,PSDB,Centro,5,28,0.1786,10,0.5
+FHC 1,1995-08-07,PFL,Direita,2,28,0.0714,10,0.2
+FHC 1,1995-08-07,PMDB,Centro,2,28,0.0714,10,0.2
+FHC 1,1995-08-07,PTB,Direita,1,28,0.0357,10,0.1
+FHC 1,1996-01-27,Sem partido,Sem partido,18,28,0.6429,10,
+FHC 1,1996-01-27,PSDB,Centro,5,28,0.1786,10,0.5
+FHC 1,1996-01-27,PFL,Direita,2,28,0.0714,10,0.2
+FHC 1,1996-01-27,PMDB,Centro,2,28,0.0714,10,0.2
+FHC 1,1996-01-27,PTB,Direita,1,28,0.0357,10,0.1
+FHC 1,1996-07-18,Sem partido,Sem partido,18,30,0.6,12,
+FHC 1,1996-07-18,PSDB,Centro,4,30,0.1333,12,0.3333
+FHC 1,1996-07-18,PMDB,Centro,3,30,0.1,12,0.25
+FHC 1,1996-07-18,PFL,Direita,2,30,0.0667,12,0.1667
+FHC 1,1996-07-18,PPB,Direita,1,30,0.0333,12,0.0833
+FHC 1,1996-07-18,PPS,Esquerda,1,30,0.0333,12,0.0833
+FHC 1,1996-07-18,PTB,Direita,1,30,0.0333,12,0.0833
+FHC 1,1997-01-08,Sem partido,Sem partido,18,30,0.6,12,
+FHC 1,1997-01-08,PSDB,Centro,5,30,0.1667,12,0.4167
+FHC 1,1997-01-08,PFL,Direita,2,30,0.0667,12,0.1667
+FHC 1,1997-01-08,PMDB,Centro,2,30,0.0667,12,0.1667
+FHC 1,1997-01-08,PPB,Direita,1,30,0.0333,12,0.0833
+FHC 1,1997-01-08,PPS,Esquerda,1,30,0.0333,12,0.0833
+FHC 1,1997-01-08,PTB,Direita,1,30,0.0333,12,0.0833
+FHC 1,1997-06-30,Sem partido,Sem partido,17,30,0.5667,13,
+FHC 1,1997-06-30,PSDB,Centro,5,30,0.1667,13,0.3846
+FHC 1,1997-06-30,PMDB,Centro,3,30,0.1,13,0.2308
+FHC 1,1997-06-30,PFL,Direita,2,30,0.0667,13,0.1538
+FHC 1,1997-06-30,PPB,Direita,1,30,0.0333,13,0.0769
+FHC 1,1997-06-30,PPS,Esquerda,1,30,0.0333,13,0.0769
+FHC 1,1997-06-30,PTB,Direita,1,30,0.0333,13,0.0769
+FHC 1,1997-12-20,Sem partido,Sem partido,17,30,0.5667,13,
+FHC 1,1997-12-20,PSDB,Centro,5,30,0.1667,13,0.3846
+FHC 1,1997-12-20,PMDB,Centro,3,30,0.1,13,0.2308
+FHC 1,1997-12-20,PFL,Direita,2,30,0.0667,13,0.1538
+FHC 1,1997-12-20,PPB,Direita,1,30,0.0333,13,0.0769
+FHC 1,1997-12-20,PPS,Esquerda,1,30,0.0333,13,0.0769
+FHC 1,1997-12-20,PTB,Direita,1,30,0.0333,13,0.0769
+FHC 1,1998-06-11,Sem partido,Sem partido,19,29,0.6552,10,
+FHC 1,1998-06-11,PFL,Direita,3,29,0.1034,10,0.3
+FHC 1,1998-06-11,PSDB,Centro,3,29,0.1034,10,0.3
+FHC 1,1998-06-11,PMDB,Centro,2,29,0.069,10,0.2
+FHC 1,1998-06-11,PPB,Direita,1,29,0.0345,10,0.1
+FHC 1,1998-06-11,PPS,Esquerda,1,29,0.0345,10,0.1
+FHC 1,1998-12-02,Sem partido,Sem partido,18,28,0.6429,10,
+FHC 1,1998-12-02,PFL,Direita,3,28,0.1071,10,0.3
+FHC 1,1998-12-02,PSDB,Centro,3,28,0.1071,10,0.3
+FHC 1,1998-12-02,PMDB,Centro,2,28,0.0714,10,0.2
+FHC 1,1998-12-02,PPB,Direita,1,28,0.0357,10,0.1
+FHC 1,1998-12-02,PPS,Esquerda,1,28,0.0357,10,0.1
+FHC 2,1999-02-15,Sem partido,Sem partido,12,27,0.4444,15,
+FHC 2,1999-02-15,PFL,Direita,5,27,0.1852,15,0.3333
+FHC 2,1999-02-15,PSDB,Centro,5,27,0.1852,15,0.3333
+FHC 2,1999-02-15,PMDB,Centro,2,27,0.0741,15,0.1333
+FHC 2,1999-02-15,PPB,Direita,2,27,0.0741,15,0.1333
+FHC 2,1999-02-15,PPS,Esquerda,1,27,0.037,15,0.0667
+FHC 2,1999-08-07,Sem partido,Sem partido,10,25,0.4,15,
+FHC 2,1999-08-07,PFL,Direita,5,25,0.2,15,0.3333
+FHC 2,1999-08-07,PSDB,Centro,5,25,0.2,15,0.3333
+FHC 2,1999-08-07,PMDB,Centro,2,25,0.08,15,0.1333
+FHC 2,1999-08-07,PPB,Direita,2,25,0.08,15,0.1333
+FHC 2,1999-08-07,PPS,Esquerda,1,25,0.04,15,0.0667
+FHC 2,2000-01-27,Sem partido,Sem partido,11,24,0.4583,13,
+FHC 2,2000-01-27,PFL,Direita,4,24,0.1667,13,0.3077
+FHC 2,2000-01-27,PSDB,Centro,4,24,0.1667,13,0.3077
+FHC 2,2000-01-27,PMDB,Centro,2,24,0.0833,13,0.1538
+FHC 2,2000-01-27,PPB,Direita,2,24,0.0833,13,0.1538
+FHC 2,2000-01-27,PPS,Esquerda,1,24,0.0417,13,0.0769
+FHC 2,2000-07-18,Sem partido,Sem partido,11,25,0.44,14,
+FHC 2,2000-07-18,PSDB,Centro,5,25,0.2,14,0.3571
+FHC 2,2000-07-18,PFL,Direita,4,25,0.16,14,0.2857
+FHC 2,2000-07-18,PMDB,Centro,2,25,0.08,14,0.1429
+FHC 2,2000-07-18,PPB,Direita,2,25,0.08,14,0.1429
+FHC 2,2000-07-18,PPS,Esquerda,1,25,0.04,14,0.0714
+FHC 2,2001-01-08,Sem partido,Sem partido,11,25,0.44,14,
+FHC 2,2001-01-08,PSDB,Centro,5,25,0.2,14,0.3571
+FHC 2,2001-01-08,PFL,Direita,4,25,0.16,14,0.2857
+FHC 2,2001-01-08,PMDB,Centro,2,25,0.08,14,0.1429
+FHC 2,2001-01-08,PPB,Direita,2,25,0.08,14,0.1429
+FHC 2,2001-01-08,PPS,Esquerda,1,25,0.04,14,0.0714
+FHC 2,2001-06-30,Sem partido,Sem partido,11,26,0.4231,15,
+FHC 2,2001-06-30,PSDB,Centro,7,26,0.2692,15,0.4667
+FHC 2,2001-06-30,PFL,Direita,3,26,0.1154,15,0.2
+FHC 2,2001-06-30,PMDB,Centro,2,26,0.0769,15,0.1333
+FHC 2,2001-06-30,PPB,Direita,2,26,0.0769,15,0.1333
+FHC 2,2001-06-30,PPS,Esquerda,1,26,0.0385,15,0.0667
+FHC 2,2001-12-20,Sem partido,Sem partido,11,25,0.44,14,
+FHC 2,2001-12-20,PSDB,Centro,7,25,0.28,14,0.5
+FHC 2,2001-12-20,PFL,Direita,3,25,0.12,14,0.2143
+FHC 2,2001-12-20,PPB,Direita,2,25,0.08,14,0.1429
+FHC 2,2001-12-20,PMDB,Centro,1,25,0.04,14,0.0714
+FHC 2,2001-12-20,PPS,Esquerda,1,25,0.04,14,0.0714
+FHC 2,2002-06-11,Sem partido,Sem partido,17,26,0.6538,9,
+FHC 2,2002-06-11,PSDB,Centro,6,26,0.2308,9,0.6667
+FHC 2,2002-06-11,PMDB,Centro,2,26,0.0769,9,0.2222
+FHC 2,2002-06-11,PPB,Direita,1,26,0.0385,9,0.1111
+FHC 2,2002-12-02,Sem partido,Sem partido,18,26,0.6923,8,
+FHC 2,2002-12-02,PSDB,Centro,5,26,0.1923,8,0.625
+FHC 2,2002-12-02,PMDB,Centro,2,26,0.0769,8,0.25
+FHC 2,2002-12-02,PPB,Direita,1,26,0.0385,8,0.125
+Lula 1,2003-02-15,PT,Esquerda,20,35,0.5714,28,0.7143
+Lula 1,2003-02-15,Sem partido,Sem partido,7,35,0.2,28,
+Lula 1,2003-02-15,PCdoB,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PDT,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PL,Direita,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PMDB,Centro,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PPS,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PSB,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PTB,Direita,1,35,0.0286,28,0.0357
+Lula 1,2003-02-15,PV,Centro,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PT,Esquerda,20,35,0.5714,28,0.7143
+Lula 1,2003-08-07,Sem partido,Sem partido,7,35,0.2,28,
+Lula 1,2003-08-07,PCdoB,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PDT,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PL,Direita,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PMDB,Centro,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PPS,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PSB,Esquerda,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PTB,Direita,1,35,0.0286,28,0.0357
+Lula 1,2003-08-07,PV,Centro,1,35,0.0286,28,0.0357
+Lula 1,2004-01-27,PT,Esquerda,18,34,0.5294,27,0.6667
+Lula 1,2004-01-27,Sem partido,Sem partido,7,34,0.2059,27,
+Lula 1,2004-01-27,PMDB,Centro,3,34,0.0882,27,0.1111
+Lula 1,2004-01-27,PCdoB,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-01-27,PL,Direita,1,34,0.0294,27,0.037
+Lula 1,2004-01-27,PPS,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-01-27,PSB,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-01-27,PTB,Direita,1,34,0.0294,27,0.037
+Lula 1,2004-01-27,PV,Centro,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PT,Esquerda,18,34,0.5294,27,0.6667
+Lula 1,2004-07-18,Sem partido,Sem partido,7,34,0.2059,27,
+Lula 1,2004-07-18,PMDB,Centro,3,34,0.0882,27,0.1111
+Lula 1,2004-07-18,PCdoB,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PL,Direita,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PPS,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PSB,Esquerda,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PTB,Direita,1,34,0.0294,27,0.037
+Lula 1,2004-07-18,PV,Centro,1,34,0.0294,27,0.037
+Lula 1,2005-01-08,PT,Esquerda,17,33,0.5152,27,0.6296
+Lula 1,2005-01-08,Sem partido,Sem partido,6,33,0.1818,27,
+Lula 1,2005-01-08,PMDB,Centro,3,33,0.0909,27,0.1111
+Lula 1,2005-01-08,PL,Direita,2,33,0.0606,27,0.0741
+Lula 1,2005-01-08,PCdoB,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-01-08,PPS,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-01-08,PSB,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-01-08,PTB,Direita,1,33,0.0303,27,0.037
+Lula 1,2005-01-08,PV,Centro,1,33,0.0303,27,0.037
+Lula 1,2005-06-30,PT,Esquerda,17,33,0.5152,27,0.6296
+Lula 1,2005-06-30,Sem partido,Sem partido,6,33,0.1818,27,
+Lula 1,2005-06-30,PMDB,Centro,3,33,0.0909,27,0.1111
+Lula 1,2005-06-30,PL,Direita,2,33,0.0606,27,0.0741
+Lula 1,2005-06-30,PCdoB,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-06-30,PPS,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-06-30,PSB,Esquerda,1,33,0.0303,27,0.037
+Lula 1,2005-06-30,PTB,Direita,1,33,0.0303,27,0.037
+Lula 1,2005-06-30,PV,Centro,1,33,0.0303,27,0.037
+Lula 1,2005-12-20,PT,Esquerda,15,34,0.4412,26,0.5769
+Lula 1,2005-12-20,Sem partido,Sem partido,8,34,0.2353,26,
+Lula 1,2005-12-20,PMDB,Centro,3,34,0.0882,26,0.1154
+Lula 1,2005-12-20,PL,Direita,2,34,0.0588,26,0.0769
+Lula 1,2005-12-20,PCdoB,Esquerda,1,34,0.0294,26,0.0385
+Lula 1,2005-12-20,PP,Direita,1,34,0.0294,26,0.0385
+Lula 1,2005-12-20,PPS,Esquerda,1,34,0.0294,26,0.0385
+Lula 1,2005-12-20,PSB,Esquerda,1,34,0.0294,26,0.0385
+Lula 1,2005-12-20,PTB,Direita,1,34,0.0294,26,0.0385
+Lula 1,2005-12-20,PV,Centro,1,34,0.0294,26,0.0385
+Lula 1,2006-06-11,PT,Esquerda,15,34,0.4412,24,0.625
+Lula 1,2006-06-11,Sem partido,Sem partido,10,34,0.2941,24,
+Lula 1,2006-06-11,PMDB,Centro,2,34,0.0588,24,0.0833
+Lula 1,2006-06-11,PSB,Esquerda,2,34,0.0588,24,0.0833
+Lula 1,2006-06-11,PCdoB,Esquerda,1,34,0.0294,24,0.0417
+Lula 1,2006-06-11,PL,Direita,1,34,0.0294,24,0.0417
+Lula 1,2006-06-11,PP,Direita,1,34,0.0294,24,0.0417
+Lula 1,2006-06-11,PTB,Direita,1,34,0.0294,24,0.0417
+Lula 1,2006-06-11,PV,Centro,1,34,0.0294,24,0.0417
+Lula 1,2006-12-02,PT,Esquerda,15,34,0.4412,25,0.6
+Lula 1,2006-12-02,Sem partido,Sem partido,9,34,0.2647,25,
+Lula 1,2006-12-02,PMDB,Centro,3,34,0.0882,25,0.12
+Lula 1,2006-12-02,PSB,Esquerda,2,34,0.0588,25,0.08
+Lula 1,2006-12-02,PCdoB,Esquerda,1,34,0.0294,25,0.04
+Lula 1,2006-12-02,PL,Direita,1,34,0.0294,25,0.04
+Lula 1,2006-12-02,PP,Direita,1,34,0.0294,25,0.04
+Lula 1,2006-12-02,PTB,Direita,1,34,0.0294,25,0.04
+Lula 1,2006-12-02,PV,Centro,1,34,0.0294,25,0.04
+Lula 2,2007-02-15,PT,Esquerda,15,35,0.4286,25,0.6
+Lula 2,2007-02-15,Sem partido,Sem partido,10,35,0.2857,25,
+Lula 2,2007-02-15,PMDB,Centro,3,35,0.0857,25,0.12
+Lula 2,2007-02-15,PSB,Esquerda,2,35,0.0571,25,0.08
+Lula 2,2007-02-15,PCdoB,Esquerda,1,35,0.0286,25,0.04
+Lula 2,2007-02-15,PL,Direita,1,35,0.0286,25,0.04
+Lula 2,2007-02-15,PP,Direita,1,35,0.0286,25,0.04
+Lula 2,2007-02-15,PTB,Direita,1,35,0.0286,25,0.04
+Lula 2,2007-02-15,PV,Centro,1,35,0.0286,25,0.04
+Lula 2,2007-08-07,PT,Esquerda,15,36,0.4167,29,0.5172
+Lula 2,2007-08-07,Sem partido,Sem partido,7,36,0.1944,29,
+Lula 2,2007-08-07,PMDB,Centro,6,36,0.1667,29,0.2069
+Lula 2,2007-08-07,PSB,Esquerda,2,36,0.0556,29,0.069
+Lula 2,2007-08-07,PCdoB,Esquerda,1,36,0.0278,29,0.0345
+Lula 2,2007-08-07,PDT,Esquerda,1,36,0.0278,29,0.0345
+Lula 2,2007-08-07,PP,Direita,1,36,0.0278,29,0.0345
+Lula 2,2007-08-07,PR,Direita,1,36,0.0278,29,0.0345
+Lula 2,2007-08-07,PTB,Direita,1,36,0.0278,29,0.0345
+Lula 2,2007-08-07,PV,Centro,1,36,0.0278,29,0.0345
+Lula 2,2008-01-27,PT,Esquerda,15,37,0.4054,30,0.5
+Lula 2,2008-01-27,PMDB,Centro,7,37,0.1892,30,0.2333
+Lula 2,2008-01-27,Sem partido,Sem partido,7,37,0.1892,30,
+Lula 2,2008-01-27,PSB,Esquerda,2,37,0.0541,30,0.0667
+Lula 2,2008-01-27,PCdoB,Esquerda,1,37,0.027,30,0.0333
+Lula 2,2008-01-27,PDT,Esquerda,1,37,0.027,30,0.0333
+Lula 2,2008-01-27,PP,Direita,1,37,0.027,30,0.0333
+Lula 2,2008-01-27,PR,Direita,1,37,0.027,30,0.0333
+Lula 2,2008-01-27,PTB,Direita,1,37,0.027,30,0.0333
+Lula 2,2008-01-27,PV,Centro,1,37,0.027,30,0.0333
+Lula 2,2008-07-18,PT,Esquerda,14,37,0.3784,29,0.4828
+Lula 2,2008-07-18,Sem partido,Sem partido,8,37,0.2162,29,
+Lula 2,2008-07-18,PMDB,Centro,7,37,0.1892,29,0.2414
+Lula 2,2008-07-18,PSB,Esquerda,2,37,0.0541,29,0.069
+Lula 2,2008-07-18,PCdoB,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2008-07-18,PDT,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2008-07-18,PP,Direita,1,37,0.027,29,0.0345
+Lula 2,2008-07-18,PR,Direita,1,37,0.027,29,0.0345
+Lula 2,2008-07-18,PTB,Direita,1,37,0.027,29,0.0345
+Lula 2,2008-07-18,PV,Centro,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PT,Esquerda,14,37,0.3784,29,0.4828
+Lula 2,2009-01-08,Sem partido,Sem partido,8,37,0.2162,29,
+Lula 2,2009-01-08,PMDB,Centro,7,37,0.1892,29,0.2414
+Lula 2,2009-01-08,PSB,Esquerda,2,37,0.0541,29,0.069
+Lula 2,2009-01-08,PCdoB,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PDT,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PP,Direita,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PR,Direita,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PTB,Direita,1,37,0.027,29,0.0345
+Lula 2,2009-01-08,PV,Centro,1,37,0.027,29,0.0345
+Lula 2,2009-06-30,PT,Esquerda,14,36,0.3889,29,0.4828
+Lula 2,2009-06-30,PMDB,Centro,7,36,0.1944,29,0.2414
+Lula 2,2009-06-30,Sem partido,Sem partido,7,36,0.1944,29,
+Lula 2,2009-06-30,PSB,Esquerda,2,36,0.0556,29,0.069
+Lula 2,2009-06-30,PCdoB,Esquerda,1,36,0.0278,29,0.0345
+Lula 2,2009-06-30,PDT,Esquerda,1,36,0.0278,29,0.0345
+Lula 2,2009-06-30,PP,Direita,1,36,0.0278,29,0.0345
+Lula 2,2009-06-30,PR,Direita,1,36,0.0278,29,0.0345
+Lula 2,2009-06-30,PTB,Direita,1,36,0.0278,29,0.0345
+Lula 2,2009-06-30,PV,Centro,1,36,0.0278,29,0.0345
+Lula 2,2009-12-20,PT,Esquerda,15,37,0.4054,29,0.5172
+Lula 2,2009-12-20,Sem partido,Sem partido,8,37,0.2162,29,
+Lula 2,2009-12-20,PMDB,Centro,7,37,0.1892,29,0.2414
+Lula 2,2009-12-20,PSB,Esquerda,2,37,0.0541,29,0.069
+Lula 2,2009-12-20,PCdoB,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2009-12-20,PDT,Esquerda,1,37,0.027,29,0.0345
+Lula 2,2009-12-20,PP,Direita,1,37,0.027,29,0.0345
+Lula 2,2009-12-20,PR,Direita,1,37,0.027,29,0.0345
+Lula 2,2009-12-20,PV,Centro,1,37,0.027,29,0.0345
+Lula 2,2010-06-11,PT,Esquerda,13,37,0.3514,27,0.4815
+Lula 2,2010-06-11,Sem partido,Sem partido,10,37,0.2703,27,
+Lula 2,2010-06-11,PMDB,Centro,7,37,0.1892,27,0.2593
+Lula 2,2010-06-11,PSB,Esquerda,2,37,0.0541,27,0.0741
+Lula 2,2010-06-11,PCdoB,Esquerda,1,37,0.027,27,0.037
+Lula 2,2010-06-11,PDT,Esquerda,1,37,0.027,27,0.037
+Lula 2,2010-06-11,PP,Direita,1,37,0.027,27,0.037
+Lula 2,2010-06-11,PR,Direita,1,37,0.027,27,0.037
+Lula 2,2010-06-11,PV,Centro,1,37,0.027,27,0.037
+Lula 2,2010-12-02,PT,Esquerda,12,37,0.3243,26,0.4615
+Lula 2,2010-12-02,Sem partido,Sem partido,11,37,0.2973,26,
+Lula 2,2010-12-02,PMDB,Centro,7,37,0.1892,26,0.2692
+Lula 2,2010-12-02,PSB,Esquerda,2,37,0.0541,26,0.0769
+Lula 2,2010-12-02,PCdoB,Esquerda,1,37,0.027,26,0.0385
+Lula 2,2010-12-02,PDT,Esquerda,1,37,0.027,26,0.0385
+Lula 2,2010-12-02,PP,Direita,1,37,0.027,26,0.0385
+Lula 2,2010-12-02,PR,Direita,1,37,0.027,26,0.0385
+Lula 2,2010-12-02,PV,Centro,1,37,0.027,26,0.0385
+Dilma 1,2011-02-15,PT,Esquerda,16,38,0.4211,29,0.5517
+Dilma 1,2011-02-15,Sem partido,Sem partido,9,38,0.2368,29,
+Dilma 1,2011-02-15,PMDB,Centro,6,38,0.1579,29,0.2069
+Dilma 1,2011-02-15,PDT,Esquerda,2,38,0.0526,29,0.069
+Dilma 1,2011-02-15,PSB,Esquerda,2,38,0.0526,29,0.069
+Dilma 1,2011-02-15,PCdoB,Esquerda,1,38,0.0263,29,0.0345
+Dilma 1,2011-02-15,PP,Direita,1,38,0.0263,29,0.0345
+Dilma 1,2011-02-15,PR,Direita,1,38,0.0263,29,0.0345
+Dilma 1,2011-08-07,PT,Esquerda,17,39,0.4359,29,0.5862
+Dilma 1,2011-08-07,Sem partido,Sem partido,10,39,0.2564,29,
+Dilma 1,2011-08-07,PMDB,Centro,5,39,0.1282,29,0.1724
+Dilma 1,2011-08-07,PDT,Esquerda,2,39,0.0513,29,0.069
+Dilma 1,2011-08-07,PSB,Esquerda,2,39,0.0513,29,0.069
+Dilma 1,2011-08-07,PCdoB,Esquerda,1,39,0.0256,29,0.0345
+Dilma 1,2011-08-07,PP,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2011-08-07,PR,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2012-01-27,PT,Esquerda,16,38,0.4211,27,0.5926
+Dilma 1,2012-01-27,Sem partido,Sem partido,11,38,0.2895,27,
+Dilma 1,2012-01-27,PMDB,Centro,5,38,0.1316,27,0.1852
+Dilma 1,2012-01-27,PSB,Esquerda,2,38,0.0526,27,0.0741
+Dilma 1,2012-01-27,PCdoB,Esquerda,1,38,0.0263,27,0.037
+Dilma 1,2012-01-27,PDT,Esquerda,1,38,0.0263,27,0.037
+Dilma 1,2012-01-27,PP,Direita,1,38,0.0263,27,0.037
+Dilma 1,2012-01-27,PR,Direita,1,38,0.0263,27,0.037
+Dilma 1,2012-07-18,PT,Esquerda,15,39,0.3846,28,0.5357
+Dilma 1,2012-07-18,Sem partido,Sem partido,11,39,0.2821,28,
+Dilma 1,2012-07-18,PMDB,Centro,5,39,0.1282,28,0.1786
+Dilma 1,2012-07-18,PDT,Esquerda,2,39,0.0513,28,0.0714
+Dilma 1,2012-07-18,PSB,Esquerda,2,39,0.0513,28,0.0714
+Dilma 1,2012-07-18,PCdoB,Esquerda,1,39,0.0256,28,0.0357
+Dilma 1,2012-07-18,PP,Direita,1,39,0.0256,28,0.0357
+Dilma 1,2012-07-18,PR,Direita,1,39,0.0256,28,0.0357
+Dilma 1,2012-07-18,PRB,Direita,1,39,0.0256,28,0.0357
+Dilma 1,2013-01-08,PT,Esquerda,16,39,0.4103,29,0.5517
+Dilma 1,2013-01-08,Sem partido,Sem partido,10,39,0.2564,29,
+Dilma 1,2013-01-08,PMDB,Centro,5,39,0.1282,29,0.1724
+Dilma 1,2013-01-08,PDT,Esquerda,2,39,0.0513,29,0.069
+Dilma 1,2013-01-08,PSB,Esquerda,2,39,0.0513,29,0.069
+Dilma 1,2013-01-08,PCdoB,Esquerda,1,39,0.0256,29,0.0345
+Dilma 1,2013-01-08,PP,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-01-08,PR,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-01-08,PRB,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PT,Esquerda,16,39,0.4103,29,0.5517
+Dilma 1,2013-06-30,Sem partido,Sem partido,10,39,0.2564,29,
+Dilma 1,2013-06-30,PMDB,Centro,5,39,0.1282,29,0.1724
+Dilma 1,2013-06-30,PSB,Esquerda,2,39,0.0513,29,0.069
+Dilma 1,2013-06-30,PCdoB,Esquerda,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PDT,Esquerda,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PP,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PR,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PRB,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-06-30,PSD,Direita,1,39,0.0256,29,0.0345
+Dilma 1,2013-12-20,PT,Esquerda,16,39,0.4103,27,0.5926
+Dilma 1,2013-12-20,Sem partido,Sem partido,12,39,0.3077,27,
+Dilma 1,2013-12-20,PMDB,Centro,5,39,0.1282,27,0.1852
+Dilma 1,2013-12-20,PCdoB,Esquerda,1,39,0.0256,27,0.037
+Dilma 1,2013-12-20,PDT,Esquerda,1,39,0.0256,27,0.037
+Dilma 1,2013-12-20,PP,Direita,1,39,0.0256,27,0.037
+Dilma 1,2013-12-20,PR,Direita,1,39,0.0256,27,0.037
+Dilma 1,2013-12-20,PRB,Direita,1,39,0.0256,27,0.037
+Dilma 1,2013-12-20,PSD,Direita,1,39,0.0256,27,0.037
+Dilma 1,2014-06-11,PT,Esquerda,15,39,0.3846,25,0.6
+Dilma 1,2014-06-11,Sem partido,Sem partido,14,39,0.359,25,
+Dilma 1,2014-06-11,PMDB,Centro,4,39,0.1026,25,0.16
+Dilma 1,2014-06-11,PCdoB,Esquerda,1,39,0.0256,25,0.04
+Dilma 1,2014-06-11,PDT,Esquerda,1,39,0.0256,25,0.04
+Dilma 1,2014-06-11,PP,Direita,1,39,0.0256,25,0.04
+Dilma 1,2014-06-11,PR,Direita,1,39,0.0256,25,0.04
+Dilma 1,2014-06-11,PRB,Direita,1,39,0.0256,25,0.04
+Dilma 1,2014-06-11,PSD,Direita,1,39,0.0256,25,0.04
+Dilma 1,2014-12-02,PT,Esquerda,14,38,0.3684,25,0.56
+Dilma 1,2014-12-02,Sem partido,Sem partido,13,38,0.3421,25,
+Dilma 1,2014-12-02,PMDB,Centro,4,38,0.1053,25,0.16
+Dilma 1,2014-12-02,PR,Direita,2,38,0.0526,25,0.08
+Dilma 1,2014-12-02,PCdoB,Esquerda,1,38,0.0263,25,0.04
+Dilma 1,2014-12-02,PDT,Esquerda,1,38,0.0263,25,0.04
+Dilma 1,2014-12-02,PP,Direita,1,38,0.0263,25,0.04
+Dilma 1,2014-12-02,PRB,Direita,1,38,0.0263,25,0.04
+Dilma 1,2014-12-02,PSD,Direita,1,38,0.0263,25,0.04
+Dilma 2,2015-02-15,PT,Esquerda,13,39,0.3333,27,0.4815
+Dilma 2,2015-02-15,Sem partido,Sem partido,12,39,0.3077,27,
+Dilma 2,2015-02-15,PMDB,Centro,5,39,0.1282,27,0.1852
+Dilma 2,2015-02-15,PSD,Direita,2,39,0.0513,27,0.0741
+Dilma 2,2015-02-15,PCdoB,Esquerda,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PDT,Esquerda,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PP,Direita,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PR,Direita,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PRB,Direita,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PROS,Centro,1,39,0.0256,27,0.037
+Dilma 2,2015-02-15,PTB,Direita,1,39,0.0256,27,0.037
+Dilma 2,2015-09-14,PT,Esquerda,13,38,0.3421,27,0.4815
+Dilma 2,2015-09-14,Sem partido,Sem partido,11,38,0.2895,27,
+Dilma 2,2015-09-14,PMDB,Centro,6,38,0.1579,27,0.2222
+Dilma 2,2015-09-14,PSD,Direita,2,38,0.0526,27,0.0741
+Dilma 2,2015-09-14,PCdoB,Esquerda,1,38,0.0263,27,0.037
+Dilma 2,2015-09-14,PDT,Esquerda,1,38,0.0263,27,0.037
+Dilma 2,2015-09-14,PP,Direita,1,38,0.0263,27,0.037
+Dilma 2,2015-09-14,PR,Direita,1,38,0.0263,27,0.037
+Dilma 2,2015-09-14,PRB,Direita,1,38,0.0263,27,0.037
+Dilma 2,2015-09-14,PTB,Direita,1,38,0.0263,27,0.037
+Dilma 2,2016-04-12,PT,Esquerda,8,28,0.2857,20,0.4
+Dilma 2,2016-04-12,Sem partido,Sem partido,8,28,0.2857,20,
+Dilma 2,2016-04-12,PMDB,Centro,6,28,0.2143,20,0.3
+Dilma 2,2016-04-12,PCdoB,Esquerda,1,28,0.0357,20,0.05
+Dilma 2,2016-04-12,PDT,Esquerda,1,28,0.0357,20,0.05
+Dilma 2,2016-04-12,PP,Direita,1,28,0.0357,20,0.05
+Dilma 2,2016-04-12,PR,Direita,1,28,0.0357,20,0.05
+Dilma 2,2016-04-12,PSD,Direita,1,28,0.0357,20,0.05
+Dilma 2,2016-04-12,PTB,Direita,1,28,0.0357,20,0.05
+Temer,2016-06-26,PMDB,Centro,6,24,0.25,20,0.3
+Temer,2016-06-26,Sem partido,Sem partido,4,24,0.1667,20,
+Temer,2016-06-26,PSDB,Centro,3,24,0.125,20,0.15
+Temer,2016-06-26,PP,Direita,2,24,0.0833,20,0.1
+Temer,2016-06-26,PSD,Direita,2,24,0.0833,20,0.1
+Temer,2016-06-26,DEM,Direita,1,24,0.0417,20,0.05
+Temer,2016-06-26,PPS,Esquerda,1,24,0.0417,20,0.05
+Temer,2016-06-26,PR,Direita,1,24,0.0417,20,0.05
+Temer,2016-06-26,PRB,Direita,1,24,0.0417,20,0.05
+Temer,2016-06-26,PSB,Esquerda,1,24,0.0417,20,0.05
+Temer,2016-06-26,PTB,Direita,1,24,0.0417,20,0.05
+Temer,2016-06-26,PV,Centro,1,24,0.0417,20,0.05
+Temer,2016-12-20,PMDB,Centro,5,24,0.2083,21,0.2381
+Temer,2016-12-20,PSDB,Centro,4,24,0.1667,21,0.1905
+Temer,2016-12-20,Sem partido,Sem partido,3,24,0.125,21,
+Temer,2016-12-20,PP,Direita,2,24,0.0833,21,0.0952
+Temer,2016-12-20,PPS,Esquerda,2,24,0.0833,21,0.0952
+Temer,2016-12-20,PSD,Direita,2,24,0.0833,21,0.0952
+Temer,2016-12-20,DEM,Direita,1,24,0.0417,21,0.0476
+Temer,2016-12-20,PR,Direita,1,24,0.0417,21,0.0476
+Temer,2016-12-20,PRB,Direita,1,24,0.0417,21,0.0476
+Temer,2016-12-20,PSB,Esquerda,1,24,0.0417,21,0.0476
+Temer,2016-12-20,PTB,Direita,1,24,0.0417,21,0.0476
+Temer,2016-12-20,PV,Centro,1,24,0.0417,21,0.0476
+Temer,2017-06-16,PMDB,Centro,7,27,0.2593,23,0.3043
+Temer,2017-06-16,PSDB,Centro,5,27,0.1852,23,0.2174
+Temer,2017-06-16,Sem partido,Sem partido,4,27,0.1481,23,
+Temer,2017-06-16,PP,Direita,2,27,0.0741,23,0.087
+Temer,2017-06-16,PSD,Direita,2,27,0.0741,23,0.087
+Temer,2017-06-16,DEM,Direita,1,27,0.037,23,0.0435
+Temer,2017-06-16,PPS,Esquerda,1,27,0.037,23,0.0435
+Temer,2017-06-16,PR,Direita,1,27,0.037,23,0.0435
+Temer,2017-06-16,PRB,Direita,1,27,0.037,23,0.0435
+Temer,2017-06-16,PSB,Esquerda,1,27,0.037,23,0.0435
+Temer,2017-06-16,PTB,Direita,1,27,0.037,23,0.0435
+Temer,2017-06-16,PV,Centro,1,27,0.037,23,0.0435
+Temer,2017-12-11,PMDB,Centro,7,28,0.25,23,0.3043
+Temer,2017-12-11,Sem partido,Sem partido,5,28,0.1786,23,
+Temer,2017-12-11,PSDB,Centro,4,28,0.1429,23,0.1739
+Temer,2017-12-11,PP,Direita,3,28,0.1071,23,0.1304
+Temer,2017-12-11,PSD,Direita,2,28,0.0714,23,0.087
+Temer,2017-12-11,DEM,Direita,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PPS,Esquerda,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PR,Direita,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PRB,Direita,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PSB,Esquerda,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PTB,Direita,1,28,0.0357,23,0.0435
+Temer,2017-12-11,PV,Centro,1,28,0.0357,23,0.0435
+Temer,2018-06-07,Sem partido,Sem partido,15,28,0.5357,13,
+Temer,2018-06-07,PP,Direita,3,28,0.1071,13,0.2308
+Temer,2018-06-07,PMDB,Centro,2,28,0.0714,13,0.1538
+Temer,2018-06-07,PSDB,Centro,2,28,0.0714,13,0.1538
+Temer,2018-06-07,MDB,Centro,1,28,0.0357,13,0.0769
+Temer,2018-06-07,PODE,Direita,1,28,0.0357,13,0.0769
+Temer,2018-06-07,PPS,Esquerda,1,28,0.0357,13,0.0769
+Temer,2018-06-07,PRB,Direita,1,28,0.0357,13,0.0769
+Temer,2018-06-07,PSD,Direita,1,28,0.0357,13,0.0769
+Temer,2018-06-07,PV,Centro,1,28,0.0357,13,0.0769
+Temer,2018-12-02,Sem partido,Sem partido,16,30,0.5333,14,
+Temer,2018-12-02,PP,Direita,3,30,0.1,14,0.2143
+Temer,2018-12-02,PMDB,Centro,2,30,0.0667,14,0.1429
+Temer,2018-12-02,PSDB,Centro,2,30,0.0667,14,0.1429
+Temer,2018-12-02,DEM,Direita,1,30,0.0333,14,0.0714
+Temer,2018-12-02,MDB,Centro,1,30,0.0333,14,0.0714
+Temer,2018-12-02,PODE,Direita,1,30,0.0333,14,0.0714
+Temer,2018-12-02,PPS,Esquerda,1,30,0.0333,14,0.0714
+Temer,2018-12-02,PRB,Direita,1,30,0.0333,14,0.0714
+Temer,2018-12-02,PSD,Direita,1,30,0.0333,14,0.0714
+Temer,2018-12-02,PV,Centro,1,30,0.0333,14,0.0714
+Bolsonaro,2019-02-15,Sem partido,Sem partido,11,21,0.5238,10,
+Bolsonaro,2019-02-15,DEM,Direita,3,21,0.1429,10,0.3
+Bolsonaro,2019-02-15,PSL,Direita,3,21,0.1429,10,0.3
+Bolsonaro,2019-02-15,MDB,Centro,1,21,0.0476,10,0.1
+Bolsonaro,2019-02-15,NOVO,Direita,1,21,0.0476,10,0.1
+Bolsonaro,2019-02-15,PP,Direita,1,21,0.0476,10,0.1
+Bolsonaro,2019-02-15,Patriota,Direita,1,21,0.0476,10,0.1
+Bolsonaro,2019-08-07,Sem partido,Sem partido,13,22,0.5909,9,
+Bolsonaro,2019-08-07,DEM,Direita,3,22,0.1364,9,0.3333
+Bolsonaro,2019-08-07,PSL,Direita,2,22,0.0909,9,0.2222
+Bolsonaro,2019-08-07,MDB,Centro,1,22,0.0455,9,0.1111
+Bolsonaro,2019-08-07,NOVO,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2019-08-07,PP,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2019-08-07,Patriota,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2020-01-27,Sem partido,Sem partido,13,22,0.5909,9,
+Bolsonaro,2020-01-27,DEM,Direita,3,22,0.1364,9,0.3333
+Bolsonaro,2020-01-27,PSL,Direita,2,22,0.0909,9,0.2222
+Bolsonaro,2020-01-27,MDB,Centro,1,22,0.0455,9,0.1111
+Bolsonaro,2020-01-27,NOVO,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2020-01-27,PP,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2020-01-27,Patriota,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2020-07-18,Sem partido,Sem partido,14,23,0.6087,9,
+Bolsonaro,2020-07-18,DEM,Direita,2,23,0.087,9,0.2222
+Bolsonaro,2020-07-18,PSL,Direita,2,23,0.087,9,0.2222
+Bolsonaro,2020-07-18,NOVO,Direita,1,23,0.0435,9,0.1111
+Bolsonaro,2020-07-18,PP,Direita,1,23,0.0435,9,0.1111
+Bolsonaro,2020-07-18,PSD,Direita,1,23,0.0435,9,0.1111
+Bolsonaro,2020-07-18,PSDB,Centro,1,23,0.0435,9,0.1111
+Bolsonaro,2020-07-18,Patriota,Direita,1,23,0.0435,9,0.1111
+Bolsonaro,2021-01-08,Sem partido,Sem partido,13,22,0.5909,9,
+Bolsonaro,2021-01-08,DEM,Direita,2,22,0.0909,9,0.2222
+Bolsonaro,2021-01-08,NOVO,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,PP,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,PSC,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,PSD,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,PSDB,Centro,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,PSL,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-01-08,Patriota,Direita,1,22,0.0455,9,0.1111
+Bolsonaro,2021-06-30,Sem partido,Sem partido,11,22,0.5,11,
+Bolsonaro,2021-06-30,DEM,Direita,2,22,0.0909,11,0.1818
+Bolsonaro,2021-06-30,PSL,Direita,2,22,0.0909,11,0.1818
+Bolsonaro,2021-06-30,PL,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,PP,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,PSC,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,PSD,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,PSDB,Centro,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,Patriota,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-06-30,Republicanos,Direita,1,22,0.0455,11,0.0909
+Bolsonaro,2021-12-20,Sem partido,Sem partido,10,23,0.4348,12,
+Bolsonaro,2021-12-20,DEM,Direita,2,23,0.087,12,0.1667
+Bolsonaro,2021-12-20,PP,Direita,2,23,0.087,12,0.1667
+Bolsonaro,2021-12-20,PSL,Direita,2,23,0.087,12,0.1667
+Bolsonaro,2021-12-20,Não localizado,Não localizado,1,23,0.0435,12,
+Bolsonaro,2021-12-20,PL,Direita,1,23,0.0435,12,0.0833
+Bolsonaro,2021-12-20,PSC,Direita,1,23,0.0435,12,0.0833
+Bolsonaro,2021-12-20,PSD,Direita,1,23,0.0435,12,0.0833
+Bolsonaro,2021-12-20,PSDB,Centro,1,23,0.0435,12,0.0833
+Bolsonaro,2021-12-20,Patriota,Direita,1,23,0.0435,12,0.0833
+Bolsonaro,2021-12-20,Republicanos,Direita,1,23,0.0435,12,0.0833
+Bolsonaro,2022-06-11,Sem partido,Sem partido,16,23,0.6957,6,
+Bolsonaro,2022-06-11,PSD,Direita,2,23,0.087,6,0.3333
+Bolsonaro,2022-06-11,Não localizado,Não localizado,1,23,0.0435,6,
+Bolsonaro,2022-06-11,PP,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-06-11,PSL,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-06-11,Patriota,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-06-11,Republicanos,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-12-02,Sem partido,Sem partido,16,23,0.6957,6,
+Bolsonaro,2022-12-02,PSD,Direita,2,23,0.087,6,0.3333
+Bolsonaro,2022-12-02,Não localizado,Não localizado,1,23,0.0435,6,
+Bolsonaro,2022-12-02,PP,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-12-02,PSL,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-12-02,Patriota,Direita,1,23,0.0435,6,0.1667
+Bolsonaro,2022-12-02,Republicanos,Direita,1,23,0.0435,6,0.1667
+Lula 3,2023-02-15,PT,Esquerda,11,37,0.2973,27,0.4074
+Lula 3,2023-02-15,Sem partido,Sem partido,9,37,0.2432,27,
+Lula 3,2023-02-15,MDB,Centro,3,37,0.0811,27,0.1111
+Lula 3,2023-02-15,PSB,Esquerda,3,37,0.0811,27,0.1111
+Lula 3,2023-02-15,PSD,Direita,3,37,0.0811,27,0.1111
+Lula 3,2023-02-15,PDT,Esquerda,2,37,0.0541,27,0.0741
+Lula 3,2023-02-15,União Brasil,Direita,2,37,0.0541,27,0.0741
+Lula 3,2023-02-15,Não localizado,Não localizado,1,37,0.027,27,
+Lula 3,2023-02-15,PCdoB,Esquerda,1,37,0.027,27,0.037
+Lula 3,2023-02-15,PSOL,Esquerda,1,37,0.027,27,0.037
+Lula 3,2023-02-15,REDE,Esquerda,1,37,0.027,27,0.037
+Lula 3,2023-08-07,PT,Esquerda,11,37,0.2973,27,0.4074
+Lula 3,2023-08-07,Sem partido,Sem partido,9,37,0.2432,27,
+Lula 3,2023-08-07,MDB,Centro,3,37,0.0811,27,0.1111
+Lula 3,2023-08-07,PSB,Esquerda,3,37,0.0811,27,0.1111
+Lula 3,2023-08-07,PSD,Direita,3,37,0.0811,27,0.1111
+Lula 3,2023-08-07,PDT,Esquerda,2,37,0.0541,27,0.0741
+Lula 3,2023-08-07,União Brasil,Direita,2,37,0.0541,27,0.0741
+Lula 3,2023-08-07,Não localizado,Não localizado,1,37,0.027,27,
+Lula 3,2023-08-07,PCdoB,Esquerda,1,37,0.027,27,0.037
+Lula 3,2023-08-07,PSOL,Esquerda,1,37,0.027,27,0.037
+Lula 3,2023-08-07,REDE,Esquerda,1,37,0.027,27,0.037
+Lula 3,2024-01-28,PT,Esquerda,11,38,0.2895,29,0.3793
+Lula 3,2024-01-28,Sem partido,Sem partido,8,38,0.2105,29,
+Lula 3,2024-01-28,MDB,Centro,3,38,0.0789,29,0.1034
+Lula 3,2024-01-28,PSB,Esquerda,3,38,0.0789,29,0.1034
+Lula 3,2024-01-28,PSD,Direita,3,38,0.0789,29,0.1034
+Lula 3,2024-01-28,PDT,Esquerda,2,38,0.0526,29,0.069
+Lula 3,2024-01-28,União Brasil,Direita,2,38,0.0526,29,0.069
+Lula 3,2024-01-28,Não localizado,Não localizado,1,38,0.0263,29,
+Lula 3,2024-01-28,PCdoB,Esquerda,1,38,0.0263,29,0.0345
+Lula 3,2024-01-28,PP,Direita,1,38,0.0263,29,0.0345
+Lula 3,2024-01-28,PSOL,Esquerda,1,38,0.0263,29,0.0345
+Lula 3,2024-01-28,REDE,Esquerda,1,38,0.0263,29,0.0345
+Lula 3,2024-01-28,Republicanos,Direita,1,38,0.0263,29,0.0345
+Lula 3,2024-07-20,PT,Esquerda,11,38,0.2895,28,0.3929
+Lula 3,2024-07-20,Sem partido,Sem partido,9,38,0.2368,28,
+Lula 3,2024-07-20,MDB,Centro,3,38,0.0789,28,0.1071
+Lula 3,2024-07-20,PSD,Direita,3,38,0.0789,28,0.1071
+Lula 3,2024-07-20,PDT,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2024-07-20,PSB,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2024-07-20,União Brasil,Direita,2,38,0.0526,28,0.0714
+Lula 3,2024-07-20,Não localizado,Não localizado,1,38,0.0263,28,
+Lula 3,2024-07-20,PCdoB,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2024-07-20,PP,Direita,1,38,0.0263,28,0.0357
+Lula 3,2024-07-20,PSOL,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2024-07-20,REDE,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2024-07-20,Republicanos,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-01-10,PT,Esquerda,11,38,0.2895,28,0.3929
+Lula 3,2025-01-10,Sem partido,Sem partido,9,38,0.2368,28,
+Lula 3,2025-01-10,MDB,Centro,3,38,0.0789,28,0.1071
+Lula 3,2025-01-10,PSD,Direita,3,38,0.0789,28,0.1071
+Lula 3,2025-01-10,PDT,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2025-01-10,PSB,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2025-01-10,União Brasil,Direita,2,38,0.0526,28,0.0714
+Lula 3,2025-01-10,Não localizado,Não localizado,1,38,0.0263,28,
+Lula 3,2025-01-10,PCdoB,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-01-10,PP,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-01-10,PSOL,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-01-10,REDE,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-01-10,Republicanos,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,PT,Esquerda,12,38,0.3158,28,0.4286
+Lula 3,2025-07-02,Sem partido,Sem partido,9,38,0.2368,28,
+Lula 3,2025-07-02,MDB,Centro,3,38,0.0789,28,0.1071
+Lula 3,2025-07-02,PSD,Direita,3,38,0.0789,28,0.1071
+Lula 3,2025-07-02,PDT,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2025-07-02,PSB,Esquerda,2,38,0.0526,28,0.0714
+Lula 3,2025-07-02,Não localizado,Não localizado,1,38,0.0263,28,
+Lula 3,2025-07-02,PCdoB,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,PP,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,PSOL,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,REDE,Esquerda,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,Republicanos,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-07-02,União Brasil,Direita,1,38,0.0263,28,0.0357
+Lula 3,2025-12-23,PT,Esquerda,11,38,0.2895,27,0.4074
+Lula 3,2025-12-23,Sem partido,Sem partido,10,38,0.2632,27,
+Lula 3,2025-12-23,MDB,Centro,3,38,0.0789,27,0.1111
+Lula 3,2025-12-23,PSD,Direita,3,38,0.0789,27,0.1111
+Lula 3,2025-12-23,PDT,Esquerda,2,38,0.0526,27,0.0741
+Lula 3,2025-12-23,PSB,Esquerda,2,38,0.0526,27,0.0741
+Lula 3,2025-12-23,PSOL,Esquerda,2,38,0.0526,27,0.0741
+Lula 3,2025-12-23,Não localizado,Não localizado,1,38,0.0263,27,
+Lula 3,2025-12-23,PCdoB,Esquerda,1,38,0.0263,27,0.037
+Lula 3,2025-12-23,PP,Direita,1,38,0.0263,27,0.037
+Lula 3,2025-12-23,REDE,Esquerda,1,38,0.0263,27,0.037
+Lula 3,2025-12-23,Republicanos,Direita,1,38,0.0263,27,0.037
+Lula 3,2026-06-15,Sem partido,Sem partido,22,39,0.5641,14,
+Lula 3,2026-06-15,PT,Esquerda,7,39,0.1795,14,0.5
+Lula 3,2026-06-15,Não localizado,Não localizado,3,39,0.0769,14,
+Lula 3,2026-06-15,PDT,Esquerda,2,39,0.0513,14,0.1429
+Lula 3,2026-06-15,PSD,Direita,2,39,0.0513,14,0.1429
+Lula 3,2026-06-15,PCdoB,Esquerda,1,39,0.0256,14,0.0714
+Lula 3,2026-06-15,PSB,Esquerda,1,39,0.0256,14,0.0714
+Lula 3,2026-06-15,PSOL,Esquerda,1,39,0.0256,14,0.0714
+Lula 3,2026-12-06,Sem partido,Sem partido,22,39,0.5641,14,
+Lula 3,2026-12-06,PT,Esquerda,7,39,0.1795,14,0.5
+Lula 3,2026-12-06,Não localizado,Não localizado,3,39,0.0769,14,
+Lula 3,2026-12-06,PDT,Esquerda,2,39,0.0513,14,0.1429
+Lula 3,2026-12-06,PSD,Direita,2,39,0.0513,14,0.1429
+Lula 3,2026-12-06,PCdoB,Esquerda,1,39,0.0256,14,0.0714
+Lula 3,2026-12-06,PSB,Esquerda,1,39,0.0256,14,0.0714
+Lula 3,2026-12-06,PSOL,Esquerda,1,39,0.0256,14,0.0714
+Lula 4,2027-01-05,PT,Esquerda,19,41,0.4634,32,0.5938
+Lula 4,2027-01-05,Sem partido,Sem partido,8,41,0.1951,32,
+Lula 4,2027-01-05,MDB,Centro,3,41,0.0732,32,0.0938
+Lula 4,2027-01-05,PP,Direita,2,41,0.0488,32,0.0625
+Lula 4,2027-01-05,PSB,Esquerda,2,41,0.0488,32,0.0625
+Lula 4,2027-01-05,PSD,Direita,2,41,0.0488,32,0.0625
+Lula 4,2027-01-05,União Brasil,Direita,2,41,0.0488,32,0.0625
+Lula 4,2027-01-05,Não localizado,Não localizado,1,41,0.0244,32,
+Lula 4,2027-01-05,PCdoB,Esquerda,1,41,0.0244,32,0.0312
+Lula 4,2027-01-05,Republicanos,Direita,1,41,0.0244,32,0.0312

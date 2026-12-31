@@ -15,14 +15,16 @@ for a,n in ABAS.items():
 cl=[['partido','bloco','linha_tabela_C1','media_1990_2021']+[f'onda_{o}' for o in ONDAS]]
 for p in list(SIGLA)+list(FORA):
     l=SIGLA.get(p);cl.append([p,bloco(p),l or 'fora da tabela',round(media(p),3) if l else '']+(['' if v is None else v for v in BLS[l]] if l else ['']*9))
+SEMP=('Sem partido','Não localizado')
 BL=['Esquerda','Centro','Direita','Sem partido','Não localizado']
-es=[['governo','data','bloco','ministros','titulares','participacao']];pa=[['governo','data','partido','bloco','ministros','titulares','participacao']]
+es=[['governo','data','bloco','ministros','titulares','participacao','filiados','participacao_filiados']];pa=[['governo','data','partido','bloco','ministros','titulares','participacao','filiados','participacao_filiados']]
 ge=[['governo','data','mulheres','titulares','participacao']]
 for (g,d,k),(_,_,w,n) in zip(KP,FEM):
     q=sum(k.values());assert q==n
-    c=C.Counter()
+    c=C.Counter();fi=sum(v for p,v in k.items() if p not in SEMP)
+    pf=lambda p,v:'' if p in SEMP else round(v/fi,4)
     for p,v in k.items(): c[bloco(p)]+=v
-    es+=[[g,d.date(),b,c[b],q,round(c[b]/q,4)] for b in BL]
-    pa+=[[g,d.date(),p,bloco(p),v,q,round(v/q,4)] for p,v in sorted(k.items(),key=lambda x:(-x[1],x[0]))]
+    es+=[[g,d.date(),b,c[b],q,round(c[b]/q,4),fi,pf(b,c[b])] for b in BL]
+    pa+=[[g,d.date(),p,bloco(p),v,q,round(v/q,4),fi,pf(p,v)] for p,v in sorted(k.items(),key=lambda x:(-x[1],x[0]))]
     ge.append([g,d.date(),w,n,round(w/n,4)])
 grava('classificacao_partidos.csv',cl);grava('serie_espectro_semestral.csv',es);grava('serie_partido_semestral.csv',pa);grava('serie_genero_semestral.csv',ge)
