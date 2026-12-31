@@ -1,0 +1,476 @@
+governo,data,bloco,ministros,titulares,participacao
+Sarney,1985-04-29,Esquerda,0,28,0.0
+Sarney,1985-04-29,Centro,9,28,0.3214
+Sarney,1985-04-29,Direita,5,28,0.1786
+Sarney,1985-04-29,Sem partido,7,28,0.25
+Sarney,1985-04-29,Não localizado,7,28,0.25
+Sarney,1985-10-21,Esquerda,0,28,0.0
+Sarney,1985-10-21,Centro,9,28,0.3214
+Sarney,1985-10-21,Direita,5,28,0.1786
+Sarney,1985-10-21,Sem partido,6,28,0.2143
+Sarney,1985-10-21,Não localizado,8,28,0.2857
+Sarney,1986-04-14,Esquerda,0,28,0.0
+Sarney,1986-04-14,Centro,9,28,0.3214
+Sarney,1986-04-14,Direita,5,28,0.1786
+Sarney,1986-04-14,Sem partido,6,28,0.2143
+Sarney,1986-04-14,Não localizado,8,28,0.2857
+Sarney,1986-10-06,Esquerda,0,28,0.0
+Sarney,1986-10-06,Centro,10,28,0.3571
+Sarney,1986-10-06,Direita,5,28,0.1786
+Sarney,1986-10-06,Sem partido,6,28,0.2143
+Sarney,1986-10-06,Não localizado,7,28,0.25
+Sarney,1987-03-30,Esquerda,0,28,0.0
+Sarney,1987-03-30,Centro,11,28,0.3929
+Sarney,1987-03-30,Direita,5,28,0.1786
+Sarney,1987-03-30,Sem partido,6,28,0.2143
+Sarney,1987-03-30,Não localizado,6,28,0.2143
+Sarney,1987-09-21,Esquerda,0,27,0.0
+Sarney,1987-09-21,Centro,11,27,0.4074
+Sarney,1987-09-21,Direita,5,27,0.1852
+Sarney,1987-09-21,Sem partido,6,27,0.2222
+Sarney,1987-09-21,Não localizado,5,27,0.1852
+Sarney,1988-03-14,Esquerda,0,28,0.0
+Sarney,1988-03-14,Centro,10,28,0.3571
+Sarney,1988-03-14,Direita,5,28,0.1786
+Sarney,1988-03-14,Sem partido,7,28,0.25
+Sarney,1988-03-14,Não localizado,6,28,0.2143
+Sarney,1988-09-05,Esquerda,0,27,0.0
+Sarney,1988-09-05,Centro,8,27,0.2963
+Sarney,1988-09-05,Direita,5,27,0.1852
+Sarney,1988-09-05,Sem partido,7,27,0.2593
+Sarney,1988-09-05,Não localizado,7,27,0.2593
+Sarney,1989-02-27,Esquerda,0,23,0.0
+Sarney,1989-02-27,Centro,5,23,0.2174
+Sarney,1989-02-27,Direita,3,23,0.1304
+Sarney,1989-02-27,Sem partido,8,23,0.3478
+Sarney,1989-02-27,Não localizado,7,23,0.3043
+Sarney,1989-08-21,Esquerda,0,23,0.0
+Sarney,1989-08-21,Centro,5,23,0.2174
+Sarney,1989-08-21,Direita,3,23,0.1304
+Sarney,1989-08-21,Sem partido,7,23,0.3043
+Sarney,1989-08-21,Não localizado,8,23,0.3478
+Sarney,1990-02-13,Esquerda,0,22,0.0
+Sarney,1990-02-13,Centro,6,22,0.2727
+Sarney,1990-02-13,Direita,3,22,0.1364
+Sarney,1990-02-13,Sem partido,7,22,0.3182
+Sarney,1990-02-13,Não localizado,6,22,0.2727
+Collor,1990-04-29,Esquerda,0,23,0.0
+Collor,1990-04-29,Centro,1,23,0.0435
+Collor,1990-04-29,Direita,3,23,0.1304
+Collor,1990-04-29,Sem partido,19,23,0.8261
+Collor,1990-04-29,Não localizado,0,23,0.0
+Collor,1990-10-17,Esquerda,0,23,0.0
+Collor,1990-10-17,Centro,0,23,0.0
+Collor,1990-10-17,Direita,4,23,0.1739
+Collor,1990-10-17,Sem partido,19,23,0.8261
+Collor,1990-10-17,Não localizado,0,23,0.0
+Collor,1991-04-06,Esquerda,0,23,0.0
+Collor,1991-04-06,Centro,0,23,0.0
+Collor,1991-04-06,Direita,4,23,0.1739
+Collor,1991-04-06,Sem partido,19,23,0.8261
+Collor,1991-04-06,Não localizado,0,23,0.0
+Collor,1991-09-25,Esquerda,0,24,0.0
+Collor,1991-09-25,Centro,0,24,0.0
+Collor,1991-09-25,Direita,4,24,0.1667
+Collor,1991-09-25,Sem partido,20,24,0.8333
+Collor,1991-09-25,Não localizado,0,24,0.0
+Collor,1992-03-14,Esquerda,0,23,0.0
+Collor,1992-03-14,Centro,0,23,0.0
+Collor,1992-03-14,Direita,3,23,0.1304
+Collor,1992-03-14,Sem partido,20,23,0.8696
+Collor,1992-03-14,Não localizado,0,23,0.0
+Collor,1992-09-02,Esquerda,0,26,0.0
+Collor,1992-09-02,Centro,1,26,0.0385
+Collor,1992-09-02,Direita,8,26,0.3077
+Collor,1992-09-02,Sem partido,17,26,0.6538
+Collor,1992-09-02,Não localizado,0,26,0.0
+Itamar,1992-11-16,Esquerda,3,27,0.1111
+Itamar,1992-11-16,Centro,7,27,0.2593
+Itamar,1992-11-16,Direita,4,27,0.1481
+Itamar,1992-11-16,Sem partido,13,27,0.4815
+Itamar,1992-11-16,Não localizado,0,27,0.0
+Itamar,1993-05-21,Esquerda,3,27,0.1111
+Itamar,1993-05-21,Centro,7,27,0.2593
+Itamar,1993-05-21,Direita,3,27,0.1111
+Itamar,1993-05-21,Sem partido,14,27,0.5185
+Itamar,1993-05-21,Não localizado,0,27,0.0
+Itamar,1993-11-24,Esquerda,1,28,0.0357
+Itamar,1993-11-24,Centro,7,28,0.25
+Itamar,1993-11-24,Direita,4,28,0.1429
+Itamar,1993-11-24,Sem partido,16,28,0.5714
+Itamar,1993-11-24,Não localizado,0,28,0.0
+Itamar,1994-05-29,Esquerda,0,28,0.0
+Itamar,1994-05-29,Centro,4,28,0.1429
+Itamar,1994-05-29,Direita,2,28,0.0714
+Itamar,1994-05-29,Sem partido,22,28,0.7857
+Itamar,1994-05-29,Não localizado,0,28,0.0
+Itamar,1994-12-02,Esquerda,0,27,0.0
+Itamar,1994-12-02,Centro,5,27,0.1852
+Itamar,1994-12-02,Direita,2,27,0.0741
+Itamar,1994-12-02,Sem partido,20,27,0.7407
+Itamar,1994-12-02,Não localizado,0,27,0.0
+FHC 1,1995-02-15,Esquerda,0,28,0.0
+FHC 1,1995-02-15,Centro,7,28,0.25
+FHC 1,1995-02-15,Direita,3,28,0.1071
+FHC 1,1995-02-15,Sem partido,18,28,0.6429
+FHC 1,1995-02-15,Não localizado,0,28,0.0
+FHC 1,1995-08-07,Esquerda,0,28,0.0
+FHC 1,1995-08-07,Centro,7,28,0.25
+FHC 1,1995-08-07,Direita,3,28,0.1071
+FHC 1,1995-08-07,Sem partido,18,28,0.6429
+FHC 1,1995-08-07,Não localizado,0,28,0.0
+FHC 1,1996-01-27,Esquerda,0,28,0.0
+FHC 1,1996-01-27,Centro,7,28,0.25
+FHC 1,1996-01-27,Direita,3,28,0.1071
+FHC 1,1996-01-27,Sem partido,18,28,0.6429
+FHC 1,1996-01-27,Não localizado,0,28,0.0
+FHC 1,1996-07-18,Esquerda,1,30,0.0333
+FHC 1,1996-07-18,Centro,7,30,0.2333
+FHC 1,1996-07-18,Direita,4,30,0.1333
+FHC 1,1996-07-18,Sem partido,18,30,0.6
+FHC 1,1996-07-18,Não localizado,0,30,0.0
+FHC 1,1997-01-08,Esquerda,1,30,0.0333
+FHC 1,1997-01-08,Centro,7,30,0.2333
+FHC 1,1997-01-08,Direita,4,30,0.1333
+FHC 1,1997-01-08,Sem partido,18,30,0.6
+FHC 1,1997-01-08,Não localizado,0,30,0.0
+FHC 1,1997-06-30,Esquerda,1,30,0.0333
+FHC 1,1997-06-30,Centro,8,30,0.2667
+FHC 1,1997-06-30,Direita,4,30,0.1333
+FHC 1,1997-06-30,Sem partido,17,30,0.5667
+FHC 1,1997-06-30,Não localizado,0,30,0.0
+FHC 1,1997-12-20,Esquerda,1,30,0.0333
+FHC 1,1997-12-20,Centro,8,30,0.2667
+FHC 1,1997-12-20,Direita,4,30,0.1333
+FHC 1,1997-12-20,Sem partido,17,30,0.5667
+FHC 1,1997-12-20,Não localizado,0,30,0.0
+FHC 1,1998-06-11,Esquerda,1,29,0.0345
+FHC 1,1998-06-11,Centro,5,29,0.1724
+FHC 1,1998-06-11,Direita,4,29,0.1379
+FHC 1,1998-06-11,Sem partido,19,29,0.6552
+FHC 1,1998-06-11,Não localizado,0,29,0.0
+FHC 1,1998-12-02,Esquerda,1,28,0.0357
+FHC 1,1998-12-02,Centro,5,28,0.1786
+FHC 1,1998-12-02,Direita,4,28,0.1429
+FHC 1,1998-12-02,Sem partido,18,28,0.6429
+FHC 1,1998-12-02,Não localizado,0,28,0.0
+FHC 2,1999-02-15,Esquerda,1,27,0.037
+FHC 2,1999-02-15,Centro,7,27,0.2593
+FHC 2,1999-02-15,Direita,7,27,0.2593
+FHC 2,1999-02-15,Sem partido,12,27,0.4444
+FHC 2,1999-02-15,Não localizado,0,27,0.0
+FHC 2,1999-08-07,Esquerda,1,25,0.04
+FHC 2,1999-08-07,Centro,7,25,0.28
+FHC 2,1999-08-07,Direita,7,25,0.28
+FHC 2,1999-08-07,Sem partido,10,25,0.4
+FHC 2,1999-08-07,Não localizado,0,25,0.0
+FHC 2,2000-01-27,Esquerda,1,24,0.0417
+FHC 2,2000-01-27,Centro,6,24,0.25
+FHC 2,2000-01-27,Direita,6,24,0.25
+FHC 2,2000-01-27,Sem partido,11,24,0.4583
+FHC 2,2000-01-27,Não localizado,0,24,0.0
+FHC 2,2000-07-18,Esquerda,1,25,0.04
+FHC 2,2000-07-18,Centro,7,25,0.28
+FHC 2,2000-07-18,Direita,6,25,0.24
+FHC 2,2000-07-18,Sem partido,11,25,0.44
+FHC 2,2000-07-18,Não localizado,0,25,0.0
+FHC 2,2001-01-08,Esquerda,1,25,0.04
+FHC 2,2001-01-08,Centro,7,25,0.28
+FHC 2,2001-01-08,Direita,6,25,0.24
+FHC 2,2001-01-08,Sem partido,11,25,0.44
+FHC 2,2001-01-08,Não localizado,0,25,0.0
+FHC 2,2001-06-30,Esquerda,1,26,0.0385
+FHC 2,2001-06-30,Centro,9,26,0.3462
+FHC 2,2001-06-30,Direita,5,26,0.1923
+FHC 2,2001-06-30,Sem partido,11,26,0.4231
+FHC 2,2001-06-30,Não localizado,0,26,0.0
+FHC 2,2001-12-20,Esquerda,1,25,0.04
+FHC 2,2001-12-20,Centro,8,25,0.32
+FHC 2,2001-12-20,Direita,5,25,0.2
+FHC 2,2001-12-20,Sem partido,11,25,0.44
+FHC 2,2001-12-20,Não localizado,0,25,0.0
+FHC 2,2002-06-11,Esquerda,0,26,0.0
+FHC 2,2002-06-11,Centro,8,26,0.3077
+FHC 2,2002-06-11,Direita,1,26,0.0385
+FHC 2,2002-06-11,Sem partido,17,26,0.6538
+FHC 2,2002-06-11,Não localizado,0,26,0.0
+FHC 2,2002-12-02,Esquerda,0,26,0.0
+FHC 2,2002-12-02,Centro,7,26,0.2692
+FHC 2,2002-12-02,Direita,1,26,0.0385
+FHC 2,2002-12-02,Sem partido,18,26,0.6923
+FHC 2,2002-12-02,Não localizado,0,26,0.0
+Lula 1,2003-02-15,Esquerda,24,35,0.6857
+Lula 1,2003-02-15,Centro,2,35,0.0571
+Lula 1,2003-02-15,Direita,2,35,0.0571
+Lula 1,2003-02-15,Sem partido,7,35,0.2
+Lula 1,2003-02-15,Não localizado,0,35,0.0
+Lula 1,2003-08-07,Esquerda,24,35,0.6857
+Lula 1,2003-08-07,Centro,2,35,0.0571
+Lula 1,2003-08-07,Direita,2,35,0.0571
+Lula 1,2003-08-07,Sem partido,7,35,0.2
+Lula 1,2003-08-07,Não localizado,0,35,0.0
+Lula 1,2004-01-27,Esquerda,21,34,0.6176
+Lula 1,2004-01-27,Centro,4,34,0.1176
+Lula 1,2004-01-27,Direita,2,34,0.0588
+Lula 1,2004-01-27,Sem partido,7,34,0.2059
+Lula 1,2004-01-27,Não localizado,0,34,0.0
+Lula 1,2004-07-18,Esquerda,21,34,0.6176
+Lula 1,2004-07-18,Centro,4,34,0.1176
+Lula 1,2004-07-18,Direita,2,34,0.0588
+Lula 1,2004-07-18,Sem partido,7,34,0.2059
+Lula 1,2004-07-18,Não localizado,0,34,0.0
+Lula 1,2005-01-08,Esquerda,20,33,0.6061
+Lula 1,2005-01-08,Centro,4,33,0.1212
+Lula 1,2005-01-08,Direita,3,33,0.0909
+Lula 1,2005-01-08,Sem partido,6,33,0.1818
+Lula 1,2005-01-08,Não localizado,0,33,0.0
+Lula 1,2005-06-30,Esquerda,20,33,0.6061
+Lula 1,2005-06-30,Centro,4,33,0.1212
+Lula 1,2005-06-30,Direita,3,33,0.0909
+Lula 1,2005-06-30,Sem partido,6,33,0.1818
+Lula 1,2005-06-30,Não localizado,0,33,0.0
+Lula 1,2005-12-20,Esquerda,18,34,0.5294
+Lula 1,2005-12-20,Centro,4,34,0.1176
+Lula 1,2005-12-20,Direita,4,34,0.1176
+Lula 1,2005-12-20,Sem partido,8,34,0.2353
+Lula 1,2005-12-20,Não localizado,0,34,0.0
+Lula 1,2006-06-11,Esquerda,18,34,0.5294
+Lula 1,2006-06-11,Centro,3,34,0.0882
+Lula 1,2006-06-11,Direita,3,34,0.0882
+Lula 1,2006-06-11,Sem partido,10,34,0.2941
+Lula 1,2006-06-11,Não localizado,0,34,0.0
+Lula 1,2006-12-02,Esquerda,18,34,0.5294
+Lula 1,2006-12-02,Centro,4,34,0.1176
+Lula 1,2006-12-02,Direita,3,34,0.0882
+Lula 1,2006-12-02,Sem partido,9,34,0.2647
+Lula 1,2006-12-02,Não localizado,0,34,0.0
+Lula 2,2007-02-15,Esquerda,18,35,0.5143
+Lula 2,2007-02-15,Centro,4,35,0.1143
+Lula 2,2007-02-15,Direita,3,35,0.0857
+Lula 2,2007-02-15,Sem partido,10,35,0.2857
+Lula 2,2007-02-15,Não localizado,0,35,0.0
+Lula 2,2007-08-07,Esquerda,19,36,0.5278
+Lula 2,2007-08-07,Centro,7,36,0.1944
+Lula 2,2007-08-07,Direita,3,36,0.0833
+Lula 2,2007-08-07,Sem partido,7,36,0.1944
+Lula 2,2007-08-07,Não localizado,0,36,0.0
+Lula 2,2008-01-27,Esquerda,19,37,0.5135
+Lula 2,2008-01-27,Centro,8,37,0.2162
+Lula 2,2008-01-27,Direita,3,37,0.0811
+Lula 2,2008-01-27,Sem partido,7,37,0.1892
+Lula 2,2008-01-27,Não localizado,0,37,0.0
+Lula 2,2008-07-18,Esquerda,18,37,0.4865
+Lula 2,2008-07-18,Centro,8,37,0.2162
+Lula 2,2008-07-18,Direita,3,37,0.0811
+Lula 2,2008-07-18,Sem partido,8,37,0.2162
+Lula 2,2008-07-18,Não localizado,0,37,0.0
+Lula 2,2009-01-08,Esquerda,18,37,0.4865
+Lula 2,2009-01-08,Centro,8,37,0.2162
+Lula 2,2009-01-08,Direita,3,37,0.0811
+Lula 2,2009-01-08,Sem partido,8,37,0.2162
+Lula 2,2009-01-08,Não localizado,0,37,0.0
+Lula 2,2009-06-30,Esquerda,18,36,0.5
+Lula 2,2009-06-30,Centro,8,36,0.2222
+Lula 2,2009-06-30,Direita,3,36,0.0833
+Lula 2,2009-06-30,Sem partido,7,36,0.1944
+Lula 2,2009-06-30,Não localizado,0,36,0.0
+Lula 2,2009-12-20,Esquerda,19,37,0.5135
+Lula 2,2009-12-20,Centro,8,37,0.2162
+Lula 2,2009-12-20,Direita,2,37,0.0541
+Lula 2,2009-12-20,Sem partido,8,37,0.2162
+Lula 2,2009-12-20,Não localizado,0,37,0.0
+Lula 2,2010-06-11,Esquerda,17,37,0.4595
+Lula 2,2010-06-11,Centro,8,37,0.2162
+Lula 2,2010-06-11,Direita,2,37,0.0541
+Lula 2,2010-06-11,Sem partido,10,37,0.2703
+Lula 2,2010-06-11,Não localizado,0,37,0.0
+Lula 2,2010-12-02,Esquerda,16,37,0.4324
+Lula 2,2010-12-02,Centro,8,37,0.2162
+Lula 2,2010-12-02,Direita,2,37,0.0541
+Lula 2,2010-12-02,Sem partido,11,37,0.2973
+Lula 2,2010-12-02,Não localizado,0,37,0.0
+Dilma 1,2011-02-15,Esquerda,21,38,0.5526
+Dilma 1,2011-02-15,Centro,6,38,0.1579
+Dilma 1,2011-02-15,Direita,2,38,0.0526
+Dilma 1,2011-02-15,Sem partido,9,38,0.2368
+Dilma 1,2011-02-15,Não localizado,0,38,0.0
+Dilma 1,2011-08-07,Esquerda,22,39,0.5641
+Dilma 1,2011-08-07,Centro,5,39,0.1282
+Dilma 1,2011-08-07,Direita,2,39,0.0513
+Dilma 1,2011-08-07,Sem partido,10,39,0.2564
+Dilma 1,2011-08-07,Não localizado,0,39,0.0
+Dilma 1,2012-01-27,Esquerda,20,38,0.5263
+Dilma 1,2012-01-27,Centro,5,38,0.1316
+Dilma 1,2012-01-27,Direita,2,38,0.0526
+Dilma 1,2012-01-27,Sem partido,11,38,0.2895
+Dilma 1,2012-01-27,Não localizado,0,38,0.0
+Dilma 1,2012-07-18,Esquerda,20,39,0.5128
+Dilma 1,2012-07-18,Centro,5,39,0.1282
+Dilma 1,2012-07-18,Direita,3,39,0.0769
+Dilma 1,2012-07-18,Sem partido,11,39,0.2821
+Dilma 1,2012-07-18,Não localizado,0,39,0.0
+Dilma 1,2013-01-08,Esquerda,21,39,0.5385
+Dilma 1,2013-01-08,Centro,5,39,0.1282
+Dilma 1,2013-01-08,Direita,3,39,0.0769
+Dilma 1,2013-01-08,Sem partido,10,39,0.2564
+Dilma 1,2013-01-08,Não localizado,0,39,0.0
+Dilma 1,2013-06-30,Esquerda,20,39,0.5128
+Dilma 1,2013-06-30,Centro,5,39,0.1282
+Dilma 1,2013-06-30,Direita,4,39,0.1026
+Dilma 1,2013-06-30,Sem partido,10,39,0.2564
+Dilma 1,2013-06-30,Não localizado,0,39,0.0
+Dilma 1,2013-12-20,Esquerda,18,39,0.4615
+Dilma 1,2013-12-20,Centro,5,39,0.1282
+Dilma 1,2013-12-20,Direita,4,39,0.1026
+Dilma 1,2013-12-20,Sem partido,12,39,0.3077
+Dilma 1,2013-12-20,Não localizado,0,39,0.0
+Dilma 1,2014-06-11,Esquerda,17,39,0.4359
+Dilma 1,2014-06-11,Centro,4,39,0.1026
+Dilma 1,2014-06-11,Direita,4,39,0.1026
+Dilma 1,2014-06-11,Sem partido,14,39,0.359
+Dilma 1,2014-06-11,Não localizado,0,39,0.0
+Dilma 1,2014-12-02,Esquerda,16,38,0.4211
+Dilma 1,2014-12-02,Centro,4,38,0.1053
+Dilma 1,2014-12-02,Direita,5,38,0.1316
+Dilma 1,2014-12-02,Sem partido,13,38,0.3421
+Dilma 1,2014-12-02,Não localizado,0,38,0.0
+Dilma 2,2015-02-15,Esquerda,15,39,0.3846
+Dilma 2,2015-02-15,Centro,6,39,0.1538
+Dilma 2,2015-02-15,Direita,6,39,0.1538
+Dilma 2,2015-02-15,Sem partido,12,39,0.3077
+Dilma 2,2015-02-15,Não localizado,0,39,0.0
+Dilma 2,2015-09-14,Esquerda,15,38,0.3947
+Dilma 2,2015-09-14,Centro,6,38,0.1579
+Dilma 2,2015-09-14,Direita,6,38,0.1579
+Dilma 2,2015-09-14,Sem partido,11,38,0.2895
+Dilma 2,2015-09-14,Não localizado,0,38,0.0
+Dilma 2,2016-04-12,Esquerda,10,28,0.3571
+Dilma 2,2016-04-12,Centro,6,28,0.2143
+Dilma 2,2016-04-12,Direita,4,28,0.1429
+Dilma 2,2016-04-12,Sem partido,8,28,0.2857
+Dilma 2,2016-04-12,Não localizado,0,28,0.0
+Temer,2016-06-26,Esquerda,2,24,0.0833
+Temer,2016-06-26,Centro,10,24,0.4167
+Temer,2016-06-26,Direita,8,24,0.3333
+Temer,2016-06-26,Sem partido,4,24,0.1667
+Temer,2016-06-26,Não localizado,0,24,0.0
+Temer,2016-12-20,Esquerda,3,24,0.125
+Temer,2016-12-20,Centro,10,24,0.4167
+Temer,2016-12-20,Direita,8,24,0.3333
+Temer,2016-12-20,Sem partido,3,24,0.125
+Temer,2016-12-20,Não localizado,0,24,0.0
+Temer,2017-06-16,Esquerda,2,27,0.0741
+Temer,2017-06-16,Centro,13,27,0.4815
+Temer,2017-06-16,Direita,8,27,0.2963
+Temer,2017-06-16,Sem partido,4,27,0.1481
+Temer,2017-06-16,Não localizado,0,27,0.0
+Temer,2017-12-11,Esquerda,2,28,0.0714
+Temer,2017-12-11,Centro,12,28,0.4286
+Temer,2017-12-11,Direita,9,28,0.3214
+Temer,2017-12-11,Sem partido,5,28,0.1786
+Temer,2017-12-11,Não localizado,0,28,0.0
+Temer,2018-06-07,Esquerda,1,28,0.0357
+Temer,2018-06-07,Centro,6,28,0.2143
+Temer,2018-06-07,Direita,6,28,0.2143
+Temer,2018-06-07,Sem partido,15,28,0.5357
+Temer,2018-06-07,Não localizado,0,28,0.0
+Temer,2018-12-02,Esquerda,1,30,0.0333
+Temer,2018-12-02,Centro,6,30,0.2
+Temer,2018-12-02,Direita,7,30,0.2333
+Temer,2018-12-02,Sem partido,16,30,0.5333
+Temer,2018-12-02,Não localizado,0,30,0.0
+Bolsonaro,2019-02-15,Esquerda,0,21,0.0
+Bolsonaro,2019-02-15,Centro,1,21,0.0476
+Bolsonaro,2019-02-15,Direita,9,21,0.4286
+Bolsonaro,2019-02-15,Sem partido,11,21,0.5238
+Bolsonaro,2019-02-15,Não localizado,0,21,0.0
+Bolsonaro,2019-08-07,Esquerda,0,22,0.0
+Bolsonaro,2019-08-07,Centro,1,22,0.0455
+Bolsonaro,2019-08-07,Direita,8,22,0.3636
+Bolsonaro,2019-08-07,Sem partido,13,22,0.5909
+Bolsonaro,2019-08-07,Não localizado,0,22,0.0
+Bolsonaro,2020-01-27,Esquerda,0,22,0.0
+Bolsonaro,2020-01-27,Centro,1,22,0.0455
+Bolsonaro,2020-01-27,Direita,8,22,0.3636
+Bolsonaro,2020-01-27,Sem partido,13,22,0.5909
+Bolsonaro,2020-01-27,Não localizado,0,22,0.0
+Bolsonaro,2020-07-18,Esquerda,0,23,0.0
+Bolsonaro,2020-07-18,Centro,1,23,0.0435
+Bolsonaro,2020-07-18,Direita,8,23,0.3478
+Bolsonaro,2020-07-18,Sem partido,14,23,0.6087
+Bolsonaro,2020-07-18,Não localizado,0,23,0.0
+Bolsonaro,2021-01-08,Esquerda,0,22,0.0
+Bolsonaro,2021-01-08,Centro,1,22,0.0455
+Bolsonaro,2021-01-08,Direita,8,22,0.3636
+Bolsonaro,2021-01-08,Sem partido,13,22,0.5909
+Bolsonaro,2021-01-08,Não localizado,0,22,0.0
+Bolsonaro,2021-06-30,Esquerda,0,22,0.0
+Bolsonaro,2021-06-30,Centro,1,22,0.0455
+Bolsonaro,2021-06-30,Direita,10,22,0.4545
+Bolsonaro,2021-06-30,Sem partido,11,22,0.5
+Bolsonaro,2021-06-30,Não localizado,0,22,0.0
+Bolsonaro,2021-12-20,Esquerda,0,23,0.0
+Bolsonaro,2021-12-20,Centro,1,23,0.0435
+Bolsonaro,2021-12-20,Direita,11,23,0.4783
+Bolsonaro,2021-12-20,Sem partido,10,23,0.4348
+Bolsonaro,2021-12-20,Não localizado,1,23,0.0435
+Bolsonaro,2022-06-11,Esquerda,0,23,0.0
+Bolsonaro,2022-06-11,Centro,0,23,0.0
+Bolsonaro,2022-06-11,Direita,6,23,0.2609
+Bolsonaro,2022-06-11,Sem partido,16,23,0.6957
+Bolsonaro,2022-06-11,Não localizado,1,23,0.0435
+Bolsonaro,2022-12-02,Esquerda,0,23,0.0
+Bolsonaro,2022-12-02,Centro,0,23,0.0
+Bolsonaro,2022-12-02,Direita,6,23,0.2609
+Bolsonaro,2022-12-02,Sem partido,16,23,0.6957
+Bolsonaro,2022-12-02,Não localizado,1,23,0.0435
+Lula 3,2023-02-15,Esquerda,19,37,0.5135
+Lula 3,2023-02-15,Centro,3,37,0.0811
+Lula 3,2023-02-15,Direita,5,37,0.1351
+Lula 3,2023-02-15,Sem partido,9,37,0.2432
+Lula 3,2023-02-15,Não localizado,1,37,0.027
+Lula 3,2023-08-07,Esquerda,19,37,0.5135
+Lula 3,2023-08-07,Centro,3,37,0.0811
+Lula 3,2023-08-07,Direita,5,37,0.1351
+Lula 3,2023-08-07,Sem partido,9,37,0.2432
+Lula 3,2023-08-07,Não localizado,1,37,0.027
+Lula 3,2024-01-28,Esquerda,19,38,0.5
+Lula 3,2024-01-28,Centro,3,38,0.0789
+Lula 3,2024-01-28,Direita,7,38,0.1842
+Lula 3,2024-01-28,Sem partido,8,38,0.2105
+Lula 3,2024-01-28,Não localizado,1,38,0.0263
+Lula 3,2024-07-20,Esquerda,18,38,0.4737
+Lula 3,2024-07-20,Centro,3,38,0.0789
+Lula 3,2024-07-20,Direita,7,38,0.1842
+Lula 3,2024-07-20,Sem partido,9,38,0.2368
+Lula 3,2024-07-20,Não localizado,1,38,0.0263
+Lula 3,2025-01-10,Esquerda,18,38,0.4737
+Lula 3,2025-01-10,Centro,3,38,0.0789
+Lula 3,2025-01-10,Direita,7,38,0.1842
+Lula 3,2025-01-10,Sem partido,9,38,0.2368
+Lula 3,2025-01-10,Não localizado,1,38,0.0263
+Lula 3,2025-07-02,Esquerda,19,38,0.5
+Lula 3,2025-07-02,Centro,3,38,0.0789
+Lula 3,2025-07-02,Direita,6,38,0.1579
+Lula 3,2025-07-02,Sem partido,9,38,0.2368
+Lula 3,2025-07-02,Não localizado,1,38,0.0263
+Lula 3,2025-12-23,Esquerda,19,38,0.5
+Lula 3,2025-12-23,Centro,3,38,0.0789
+Lula 3,2025-12-23,Direita,5,38,0.1316
+Lula 3,2025-12-23,Sem partido,10,38,0.2632
+Lula 3,2025-12-23,Não localizado,1,38,0.0263
+Lula 3,2026-06-15,Esquerda,12,39,0.3077
+Lula 3,2026-06-15,Centro,0,39,0.0
+Lula 3,2026-06-15,Direita,2,39,0.0513
+Lula 3,2026-06-15,Sem partido,22,39,0.5641
+Lula 3,2026-06-15,Não localizado,3,39,0.0769
+Lula 3,2026-12-06,Esquerda,12,39,0.3077
+Lula 3,2026-12-06,Centro,0,39,0.0
+Lula 3,2026-12-06,Direita,2,39,0.0513
+Lula 3,2026-12-06,Sem partido,22,39,0.5641
+Lula 3,2026-12-06,Não localizado,3,39,0.0769
+Lula 4,2027-01-05,Esquerda,22,41,0.5366
+Lula 4,2027-01-05,Centro,3,41,0.0732
+Lula 4,2027-01-05,Direita,7,41,0.1707
+Lula 4,2027-01-05,Sem partido,8,41,0.1951
+Lula 4,2027-01-05,Não localizado,1,41,0.0244
